@@ -1,0 +1,501 @@
+feedback_id,beneficiary_id,feedback_date,feedback_text,true_sentiment,program_name,county,age_group,gender,polarity,subjectivity,predicted_sentiment,themes
+FB0001,BEN0001,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Nairobi Vision Drive,Nairobi,5-12,Female,-0.975,0.975,negative,breakage
+FB0002,BEN0002,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Kisumu Sight Camp,Kisumu,13-17,Male,0.52,1.0,positive,none
+FB0003,BEN0003,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nakuru EyeCare,Nakuru,5-12,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0004,BEN0004,2026-05-24,Still getting used to wearing glasses,neutral,Kisumu Sight Camp,Kisumu,13-17,Male,0.0,0.0,neutral,none
+FB0005,BEN0005,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nakuru EyeCare,Nakuru,13-17,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0006,BEN0006,2026-05-24,I lost them and cannot afford to replace,negative,Nairobi Vision Drive,Nairobi,13-17,Female,0.0,0.0,neutral,loss
+FB0007,BEN0007,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Meru Outreach,Meru,13-17,Male,-0.975,0.975,negative,breakage
+FB0008,BEN0008,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nairobi Vision Drive,Nairobi,5-12,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0009,BEN0009,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Meru Outreach,Meru,18-35,Female,0.52,1.0,positive,none
+FB0010,BEN0010,2026-05-24,My child is doing better in school since getting glasses,positive,Nakuru EyeCare,Nakuru,60+,Male,0.5,0.5,positive,improvement
+FB0011,BEN0011,2026-05-24,The frame is too tight and hurts my ears,negative,Nairobi Vision Drive,Nairobi,60+,Female,-0.1786,0.2857,negative,comfort
+FB0012,BEN0012,2026-05-24,Children at school laugh at me when I wear them,negative,Kisumu Sight Camp,Kisumu,5-12,Male,0.3,0.1,positive,stigma
+FB0013,BEN0013,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,5-12,Male,0.5,0.5,positive,improvement
+FB0014,BEN0014,2026-05-24,The glasses fit well and I wear them every day,positive,Nakuru EyeCare,Nakuru,18-35,Female,0.4,0.4,positive,none
+FB0015,BEN0015,2026-05-24,I have not had time to use them regularly,neutral,Kisumu Sight Camp,Kisumu,18-35,Female,0.0,0.0769,neutral,none
+FB0016,BEN0016,2026-05-24,Still getting used to wearing glasses,neutral,Meru Outreach,Meru,5-12,Male,0.0,0.0,neutral,none
+FB0017,BEN0017,2026-05-24,My vision seems the same with or without,neutral,Kisumu Sight Camp,Kisumu,36-60,Female,0.0,0.125,neutral,none
+FB0018,BEN0018,2026-05-24,My vision seems the same with or without,neutral,Kisumu Sight Camp,Kisumu,18-35,Male,0.0,0.125,neutral,none
+FB0019,BEN0019,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nairobi Vision Drive,Nairobi,18-35,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0020,BEN0020,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nairobi Vision Drive,Nairobi,13-17,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0021,BEN0021,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nakuru EyeCare,Nakuru,36-60,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0022,BEN0022,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Meru Outreach,Meru,13-17,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0023,BEN0023,2026-05-24,The glasses fit well and I wear them every day,positive,Nakuru EyeCare,Nakuru,60+,Female,0.4,0.4,positive,none
+FB0024,BEN0024,2026-05-24,My child is doing better in school since getting glasses,positive,Kisumu Sight Camp,Kisumu,13-17,Female,0.5,0.5,positive,improvement
+FB0025,BEN0025,2026-05-24,Still getting used to wearing glasses,neutral,Nairobi Vision Drive,Nairobi,5-12,Male,0.0,0.0,neutral,none
+FB0026,BEN0026,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,60+,Male,0.52,1.0,positive,none
+FB0027,BEN0027,2026-05-24,The glasses fit well and I wear them every day,positive,Nakuru EyeCare,Nakuru,60+,Female,0.4,0.4,positive,none
+FB0028,BEN0028,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nairobi Vision Drive,Nairobi,5-12,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0029,BEN0029,2026-05-24,"They are okay, not sure if they help much",neutral,Nairobi Vision Drive,Nairobi,18-35,Female,0.15,0.5296,positive,none
+FB0030,BEN0030,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,5-12,Female,0.52,1.0,positive,none
+FB0031,BEN0031,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,18-35,Male,0.52,1.0,positive,none
+FB0032,BEN0032,2026-05-24,Still getting used to wearing glasses,neutral,Meru Outreach,Meru,13-17,Male,0.0,0.0,neutral,none
+FB0033,BEN0033,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,5-12,Male,0.52,1.0,positive,none
+FB0034,BEN0034,2026-05-24,I lost them and cannot afford to replace,negative,Meru Outreach,Meru,13-17,Male,0.0,0.0,neutral,loss
+FB0035,BEN0035,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nairobi Vision Drive,Nairobi,5-12,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0036,BEN0036,2026-05-24,My child is doing better in school since getting glasses,positive,Kisumu Sight Camp,Kisumu,13-17,Female,0.5,0.5,positive,improvement
+FB0037,BEN0037,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Meru Outreach,Meru,60+,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0038,BEN0038,2026-05-24,My child is doing better in school since getting glasses,positive,Kisumu Sight Camp,Kisumu,18-35,Female,0.5,0.5,positive,improvement
+FB0039,BEN0039,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,60+,Female,0.52,1.0,positive,none
+FB0040,BEN0040,2026-05-24,"They are okay, not sure if they help much",neutral,Kisumu Sight Camp,Kisumu,13-17,Male,0.15,0.5296,positive,none
+FB0041,BEN0041,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,60+,Male,0.52,1.0,positive,none
+FB0042,BEN0042,2026-05-24,I lost them and cannot afford to replace,negative,Nairobi Vision Drive,Nairobi,5-12,Male,0.0,0.0,neutral,loss
+FB0043,BEN0043,2026-05-24,I lost them and cannot afford to replace,negative,Nairobi Vision Drive,Nairobi,5-12,Female,0.0,0.0,neutral,loss
+FB0044,BEN0044,2026-05-24,I have not had time to use them regularly,neutral,Kisumu Sight Camp,Kisumu,18-35,Female,0.0,0.0769,neutral,none
+FB0045,BEN0045,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Kisumu Sight Camp,Kisumu,60+,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0046,BEN0046,2026-05-24,Still getting used to wearing glasses,neutral,Nakuru EyeCare,Nakuru,36-60,Male,0.0,0.0,neutral,none
+FB0047,BEN0047,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nairobi Vision Drive,Nairobi,36-60,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0048,BEN0048,2026-05-24,The glasses fit well and I wear them every day,positive,Nakuru EyeCare,Nakuru,36-60,Male,0.4,0.4,positive,none
+FB0049,BEN0049,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,36-60,Female,0.52,1.0,positive,none
+FB0050,BEN0050,2026-05-24,"They give me headaches, I stopped wearing them",negative,Kisumu Sight Camp,Kisumu,13-17,Male,0.0,0.0,neutral,comfort
+FB0051,BEN0051,2026-05-24,The frame is too tight and hurts my ears,negative,Kisumu Sight Camp,Kisumu,36-60,Male,-0.1786,0.2857,negative,comfort
+FB0052,BEN0052,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nakuru EyeCare,Nakuru,13-17,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0053,BEN0053,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nairobi Vision Drive,Nairobi,5-12,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0054,BEN0054,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Kisumu Sight Camp,Kisumu,13-17,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0055,BEN0055,2026-05-24,My child is doing better in school since getting glasses,positive,Nakuru EyeCare,Nakuru,13-17,Female,0.5,0.5,positive,improvement
+FB0056,BEN0056,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Kisumu Sight Camp,Kisumu,36-60,Male,-0.975,0.975,negative,breakage
+FB0057,BEN0057,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,36-60,Female,0.5,0.5,positive,improvement
+FB0058,BEN0058,2026-05-24,My child is doing better in school since getting glasses,positive,Nakuru EyeCare,Nakuru,13-17,Male,0.5,0.5,positive,improvement
+FB0059,BEN0059,2026-05-24,The glasses fit well and I wear them every day,positive,Kisumu Sight Camp,Kisumu,5-12,Male,0.4,0.4,positive,none
+FB0060,BEN0060,2026-05-24,The frame is too tight and hurts my ears,negative,Nairobi Vision Drive,Nairobi,5-12,Female,-0.1786,0.2857,negative,comfort
+FB0061,BEN0061,2026-05-24,Still getting used to wearing glasses,neutral,Nairobi Vision Drive,Nairobi,60+,Male,0.0,0.0,neutral,none
+FB0062,BEN0062,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Nairobi Vision Drive,Nairobi,60+,Male,-0.975,0.975,negative,breakage
+FB0063,BEN0063,2026-05-24,My child is doing better in school since getting glasses,positive,Nakuru EyeCare,Nakuru,5-12,Male,0.5,0.5,positive,improvement
+FB0064,BEN0064,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,36-60,Female,0.52,1.0,positive,none
+FB0065,BEN0065,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Kisumu Sight Camp,Kisumu,18-35,Male,0.52,1.0,positive,none
+FB0066,BEN0066,2026-05-24,The glasses fit well and I wear them every day,positive,Nakuru EyeCare,Nakuru,13-17,Female,0.4,0.4,positive,none
+FB0067,BEN0067,2026-05-24,I wear them sometimes when reading,neutral,Meru Outreach,Meru,5-12,Male,0.0,0.0,neutral,none
+FB0068,BEN0068,2026-05-24,My child is doing better in school since getting glasses,positive,Nairobi Vision Drive,Nairobi,5-12,Male,0.5,0.5,positive,improvement
+FB0069,BEN0069,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Kisumu Sight Camp,Kisumu,18-35,Male,0.52,1.0,positive,none
+FB0070,BEN0070,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Meru Outreach,Meru,18-35,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0071,BEN0071,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Meru Outreach,Meru,60+,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0072,BEN0072,2026-05-24,My child is doing better in school since getting glasses,positive,Nairobi Vision Drive,Nairobi,13-17,Female,0.5,0.5,positive,improvement
+FB0073,BEN0073,2026-05-24,The glasses fit well and I wear them every day,positive,Nairobi Vision Drive,Nairobi,60+,Male,0.4,0.4,positive,none
+FB0074,BEN0074,2026-05-24,"They are okay, not sure if they help much",neutral,Meru Outreach,Meru,60+,Male,0.15,0.5296,positive,none
+FB0075,BEN0075,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Kisumu Sight Camp,Kisumu,18-35,Female,-0.975,0.975,negative,breakage
+FB0076,BEN0076,2026-05-24,I lost them and cannot afford to replace,negative,Nairobi Vision Drive,Nairobi,5-12,Female,0.0,0.0,neutral,loss
+FB0077,BEN0077,2026-05-24,The glasses fit well and I wear them every day,positive,Nairobi Vision Drive,Nairobi,5-12,Female,0.4,0.4,positive,none
+FB0078,BEN0078,2026-05-24,The glasses fit well and I wear them every day,positive,Meru Outreach,Meru,13-17,Female,0.4,0.4,positive,none
+FB0079,BEN0079,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nairobi Vision Drive,Nairobi,5-12,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0080,BEN0080,2026-05-24,"They are okay, not sure if they help much",neutral,Nairobi Vision Drive,Nairobi,18-35,Male,0.15,0.5296,positive,none
+FB0081,BEN0081,2026-05-24,"They are okay, not sure if they help much",neutral,Kisumu Sight Camp,Kisumu,5-12,Female,0.15,0.5296,positive,none
+FB0082,BEN0082,2026-05-24,"They give me headaches, I stopped wearing them",negative,Nairobi Vision Drive,Nairobi,18-35,Male,0.0,0.0,neutral,comfort
+FB0083,BEN0083,2026-05-24,The glasses fit well and I wear them every day,positive,Nairobi Vision Drive,Nairobi,18-35,Female,0.4,0.4,positive,none
+FB0084,BEN0084,2026-05-24,The frame is too tight and hurts my ears,negative,Kisumu Sight Camp,Kisumu,13-17,Male,-0.1786,0.2857,negative,comfort
+FB0085,BEN0085,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Nairobi Vision Drive,Nairobi,13-17,Female,-0.975,0.975,negative,breakage
+FB0086,BEN0086,2026-05-24,My vision seems the same with or without,neutral,Kisumu Sight Camp,Kisumu,18-35,Male,0.0,0.125,neutral,none
+FB0087,BEN0087,2026-05-24,The frame is too tight and hurts my ears,negative,Nakuru EyeCare,Nakuru,5-12,Female,-0.1786,0.2857,negative,comfort
+FB0088,BEN0088,2026-05-24,Children at school laugh at me when I wear them,negative,Kisumu Sight Camp,Kisumu,36-60,Female,0.3,0.1,positive,stigma
+FB0089,BEN0089,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Kisumu Sight Camp,Kisumu,13-17,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0090,BEN0090,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,18-35,Female,0.52,1.0,positive,none
+FB0091,BEN0091,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Meru Outreach,Meru,18-35,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0092,BEN0092,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nairobi Vision Drive,Nairobi,5-12,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0093,BEN0093,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,5-12,Male,0.5,0.5,positive,improvement
+FB0094,BEN0094,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Meru Outreach,Meru,18-35,Female,-0.975,0.975,negative,breakage
+FB0095,BEN0095,2026-05-24,My child is doing better in school since getting glasses,positive,Nakuru EyeCare,Nakuru,60+,Male,0.5,0.5,positive,improvement
+FB0096,BEN0096,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nairobi Vision Drive,Nairobi,36-60,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0097,BEN0097,2026-05-24,"They give me headaches, I stopped wearing them",negative,Meru Outreach,Meru,36-60,Male,0.0,0.0,neutral,comfort
+FB0098,BEN0098,2026-05-24,Still getting used to wearing glasses,neutral,Meru Outreach,Meru,5-12,Female,0.0,0.0,neutral,none
+FB0099,BEN0099,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Nakuru EyeCare,Nakuru,18-35,Female,-0.975,0.975,negative,breakage
+FB0100,BEN0100,2026-05-24,"They give me headaches, I stopped wearing them",negative,Kisumu Sight Camp,Kisumu,13-17,Female,0.0,0.0,neutral,comfort
+FB0101,BEN0101,2026-05-24,"They give me headaches, I stopped wearing them",negative,Kisumu Sight Camp,Kisumu,60+,Female,0.0,0.0,neutral,comfort
+FB0102,BEN0102,2026-05-24,Still getting used to wearing glasses,neutral,Nairobi Vision Drive,Nairobi,18-35,Female,0.0,0.0,neutral,none
+FB0103,BEN0103,2026-05-24,I lost them and cannot afford to replace,negative,Nakuru EyeCare,Nakuru,60+,Female,0.0,0.0,neutral,loss
+FB0104,BEN0104,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,36-60,Male,0.52,1.0,positive,none
+FB0105,BEN0105,2026-05-24,My child is doing better in school since getting glasses,positive,Kisumu Sight Camp,Kisumu,5-12,Female,0.5,0.5,positive,improvement
+FB0106,BEN0106,2026-05-24,The glasses fit well and I wear them every day,positive,Nairobi Vision Drive,Nairobi,13-17,Female,0.4,0.4,positive,none
+FB0107,BEN0107,2026-05-24,"They give me headaches, I stopped wearing them",negative,Kisumu Sight Camp,Kisumu,13-17,Male,0.0,0.0,neutral,comfort
+FB0108,BEN0108,2026-05-24,My vision seems the same with or without,neutral,Kisumu Sight Camp,Kisumu,36-60,Male,0.0,0.125,neutral,none
+FB0109,BEN0109,2026-05-24,My vision seems the same with or without,neutral,Nakuru EyeCare,Nakuru,60+,Male,0.0,0.125,neutral,none
+FB0110,BEN0110,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nakuru EyeCare,Nakuru,36-60,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0111,BEN0111,2026-05-24,The glasses fit well and I wear them every day,positive,Nairobi Vision Drive,Nairobi,5-12,Female,0.4,0.4,positive,none
+FB0112,BEN0112,2026-05-24,My vision seems the same with or without,neutral,Kisumu Sight Camp,Kisumu,60+,Female,0.0,0.125,neutral,none
+FB0113,BEN0113,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Kisumu Sight Camp,Kisumu,5-12,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0114,BEN0114,2026-05-24,I lost them and cannot afford to replace,negative,Nakuru EyeCare,Nakuru,60+,Female,0.0,0.0,neutral,loss
+FB0115,BEN0115,2026-05-24,My child is doing better in school since getting glasses,positive,Nakuru EyeCare,Nakuru,60+,Female,0.5,0.5,positive,improvement
+FB0116,BEN0116,2026-05-24,My vision seems the same with or without,neutral,Nakuru EyeCare,Nakuru,36-60,Female,0.0,0.125,neutral,none
+FB0117,BEN0117,2026-05-24,My vision seems the same with or without,neutral,Meru Outreach,Meru,60+,Female,0.0,0.125,neutral,none
+FB0118,BEN0118,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Meru Outreach,Meru,36-60,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0119,BEN0119,2026-05-24,I lost them and cannot afford to replace,negative,Kisumu Sight Camp,Kisumu,18-35,Female,0.0,0.0,neutral,loss
+FB0120,BEN0120,2026-05-24,"They are okay, not sure if they help much",neutral,Nairobi Vision Drive,Nairobi,13-17,Male,0.15,0.5296,positive,none
+FB0121,BEN0121,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,13-17,Male,0.52,1.0,positive,none
+FB0122,BEN0122,2026-05-24,Children at school laugh at me when I wear them,negative,Nakuru EyeCare,Nakuru,36-60,Female,0.3,0.1,positive,stigma
+FB0123,BEN0123,2026-05-24,"They give me headaches, I stopped wearing them",negative,Nakuru EyeCare,Nakuru,5-12,Male,0.0,0.0,neutral,comfort
+FB0124,BEN0124,2026-05-24,The glasses fit well and I wear them every day,positive,Nakuru EyeCare,Nakuru,60+,Male,0.4,0.4,positive,none
+FB0125,BEN0125,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nakuru EyeCare,Nakuru,5-12,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0126,BEN0126,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Nakuru EyeCare,Nakuru,36-60,Male,-0.975,0.975,negative,breakage
+FB0127,BEN0127,2026-05-24,"They are okay, not sure if they help much",neutral,Kisumu Sight Camp,Kisumu,18-35,Female,0.15,0.5296,positive,none
+FB0128,BEN0128,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nairobi Vision Drive,Nairobi,36-60,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0129,BEN0129,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Kisumu Sight Camp,Kisumu,36-60,Male,0.52,1.0,positive,none
+FB0130,BEN0130,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nakuru EyeCare,Nakuru,60+,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0131,BEN0131,2026-05-24,The frame is too tight and hurts my ears,negative,Nakuru EyeCare,Nakuru,13-17,Female,-0.1786,0.2857,negative,comfort
+FB0132,BEN0132,2026-05-24,I lost them and cannot afford to replace,negative,Nairobi Vision Drive,Nairobi,18-35,Female,0.0,0.0,neutral,loss
+FB0133,BEN0133,2026-05-24,I lost them and cannot afford to replace,negative,Kisumu Sight Camp,Kisumu,36-60,Female,0.0,0.0,neutral,loss
+FB0134,BEN0134,2026-05-24,The glasses fit well and I wear them every day,positive,Nakuru EyeCare,Nakuru,18-35,Female,0.4,0.4,positive,none
+FB0135,BEN0135,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nairobi Vision Drive,Nairobi,36-60,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0136,BEN0136,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,13-17,Male,0.5,0.5,positive,improvement
+FB0137,BEN0137,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Nairobi Vision Drive,Nairobi,13-17,Male,-0.975,0.975,negative,breakage
+FB0138,BEN0138,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Kisumu Sight Camp,Kisumu,13-17,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0139,BEN0139,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,60+,Male,0.52,1.0,positive,none
+FB0140,BEN0140,2026-05-24,I wear them sometimes when reading,neutral,Meru Outreach,Meru,18-35,Male,0.0,0.0,neutral,none
+FB0141,BEN0141,2026-05-24,I have not had time to use them regularly,neutral,Kisumu Sight Camp,Kisumu,18-35,Male,0.0,0.0769,neutral,none
+FB0142,BEN0142,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Meru Outreach,Meru,60+,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0143,BEN0143,2026-05-24,I wear them sometimes when reading,neutral,Kisumu Sight Camp,Kisumu,5-12,Male,0.0,0.0,neutral,none
+FB0144,BEN0144,2026-05-24,My vision seems the same with or without,neutral,Meru Outreach,Meru,60+,Male,0.0,0.125,neutral,none
+FB0145,BEN0145,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,60+,Female,0.5,0.5,positive,improvement
+FB0146,BEN0146,2026-05-24,My child is doing better in school since getting glasses,positive,Nairobi Vision Drive,Nairobi,60+,Female,0.5,0.5,positive,improvement
+FB0147,BEN0147,2026-05-24,My child is doing better in school since getting glasses,positive,Nakuru EyeCare,Nakuru,36-60,Male,0.5,0.5,positive,improvement
+FB0148,BEN0148,2026-05-24,Children at school laugh at me when I wear them,negative,Meru Outreach,Meru,36-60,Male,0.3,0.1,positive,stigma
+FB0149,BEN0149,2026-05-24,I lost them and cannot afford to replace,negative,Kisumu Sight Camp,Kisumu,60+,Female,0.0,0.0,neutral,loss
+FB0150,BEN0150,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nakuru EyeCare,Nakuru,36-60,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0151,BEN0151,2026-05-24,I lost them and cannot afford to replace,negative,Kisumu Sight Camp,Kisumu,5-12,Female,0.0,0.0,neutral,loss
+FB0152,BEN0152,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Kisumu Sight Camp,Kisumu,36-60,Female,0.52,1.0,positive,none
+FB0153,BEN0153,2026-05-24,The frame is too tight and hurts my ears,negative,Nairobi Vision Drive,Nairobi,36-60,Female,-0.1786,0.2857,negative,comfort
+FB0154,BEN0154,2026-05-24,"They are okay, not sure if they help much",neutral,Nakuru EyeCare,Nakuru,13-17,Female,0.15,0.5296,positive,none
+FB0155,BEN0155,2026-05-24,I lost them and cannot afford to replace,negative,Meru Outreach,Meru,18-35,Female,0.0,0.0,neutral,loss
+FB0156,BEN0156,2026-05-24,The glasses fit well and I wear them every day,positive,Kisumu Sight Camp,Kisumu,5-12,Male,0.4,0.4,positive,none
+FB0157,BEN0157,2026-05-24,I lost them and cannot afford to replace,negative,Nakuru EyeCare,Nakuru,60+,Male,0.0,0.0,neutral,loss
+FB0158,BEN0158,2026-05-24,Still getting used to wearing glasses,neutral,Nakuru EyeCare,Nakuru,36-60,Male,0.0,0.0,neutral,none
+FB0159,BEN0159,2026-05-24,I have not had time to use them regularly,neutral,Meru Outreach,Meru,13-17,Female,0.0,0.0769,neutral,none
+FB0160,BEN0160,2026-05-24,"They give me headaches, I stopped wearing them",negative,Meru Outreach,Meru,60+,Female,0.0,0.0,neutral,comfort
+FB0161,BEN0161,2026-05-24,Still getting used to wearing glasses,neutral,Meru Outreach,Meru,36-60,Female,0.0,0.0,neutral,none
+FB0162,BEN0162,2026-05-24,The frame is too tight and hurts my ears,negative,Nakuru EyeCare,Nakuru,18-35,Female,-0.1786,0.2857,negative,comfort
+FB0163,BEN0163,2026-05-24,I have not had time to use them regularly,neutral,Kisumu Sight Camp,Kisumu,5-12,Male,0.0,0.0769,neutral,none
+FB0164,BEN0164,2026-05-24,I lost them and cannot afford to replace,negative,Nairobi Vision Drive,Nairobi,60+,Male,0.0,0.0,neutral,loss
+FB0165,BEN0165,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Kisumu Sight Camp,Kisumu,36-60,Female,0.52,1.0,positive,none
+FB0166,BEN0166,2026-05-24,"They give me headaches, I stopped wearing them",negative,Nairobi Vision Drive,Nairobi,13-17,Female,0.0,0.0,neutral,comfort
+FB0167,BEN0167,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Meru Outreach,Meru,13-17,Female,0.52,1.0,positive,none
+FB0168,BEN0168,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Kisumu Sight Camp,Kisumu,18-35,Male,0.52,1.0,positive,none
+FB0169,BEN0169,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Meru Outreach,Meru,13-17,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0170,BEN0170,2026-05-24,My vision seems the same with or without,neutral,Nairobi Vision Drive,Nairobi,60+,Female,0.0,0.125,neutral,none
+FB0171,BEN0171,2026-05-24,My child is doing better in school since getting glasses,positive,Nakuru EyeCare,Nakuru,36-60,Female,0.5,0.5,positive,improvement
+FB0172,BEN0172,2026-05-24,I have not had time to use them regularly,neutral,Nairobi Vision Drive,Nairobi,18-35,Female,0.0,0.0769,neutral,none
+FB0173,BEN0173,2026-05-24,My child is doing better in school since getting glasses,positive,Nairobi Vision Drive,Nairobi,36-60,Female,0.5,0.5,positive,improvement
+FB0174,BEN0174,2026-05-24,The glasses fit well and I wear them every day,positive,Nairobi Vision Drive,Nairobi,13-17,Male,0.4,0.4,positive,none
+FB0175,BEN0175,2026-05-24,The glasses fit well and I wear them every day,positive,Nairobi Vision Drive,Nairobi,13-17,Male,0.4,0.4,positive,none
+FB0176,BEN0176,2026-05-24,My vision seems the same with or without,neutral,Kisumu Sight Camp,Kisumu,60+,Female,0.0,0.125,neutral,none
+FB0177,BEN0177,2026-05-24,I lost them and cannot afford to replace,negative,Nakuru EyeCare,Nakuru,18-35,Female,0.0,0.0,neutral,loss
+FB0178,BEN0178,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nairobi Vision Drive,Nairobi,60+,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0179,BEN0179,2026-05-24,My child is doing better in school since getting glasses,positive,Kisumu Sight Camp,Kisumu,18-35,Male,0.5,0.5,positive,improvement
+FB0180,BEN0180,2026-05-24,The glasses fit well and I wear them every day,positive,Kisumu Sight Camp,Kisumu,13-17,Male,0.4,0.4,positive,none
+FB0181,BEN0181,2026-05-24,"They are okay, not sure if they help much",neutral,Nairobi Vision Drive,Nairobi,36-60,Female,0.15,0.5296,positive,none
+FB0182,BEN0182,2026-05-24,The glasses fit well and I wear them every day,positive,Meru Outreach,Meru,5-12,Male,0.4,0.4,positive,none
+FB0183,BEN0183,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Meru Outreach,Meru,36-60,Male,0.52,1.0,positive,none
+FB0184,BEN0184,2026-05-24,Children at school laugh at me when I wear them,negative,Meru Outreach,Meru,60+,Male,0.3,0.1,positive,stigma
+FB0185,BEN0185,2026-05-24,"They give me headaches, I stopped wearing them",negative,Nairobi Vision Drive,Nairobi,60+,Male,0.0,0.0,neutral,comfort
+FB0186,BEN0186,2026-05-24,Children at school laugh at me when I wear them,negative,Meru Outreach,Meru,13-17,Male,0.3,0.1,positive,stigma
+FB0187,BEN0187,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Kisumu Sight Camp,Kisumu,18-35,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0188,BEN0188,2026-05-24,I wear them sometimes when reading,neutral,Nairobi Vision Drive,Nairobi,36-60,Female,0.0,0.0,neutral,none
+FB0189,BEN0189,2026-05-24,"They give me headaches, I stopped wearing them",negative,Meru Outreach,Meru,60+,Female,0.0,0.0,neutral,comfort
+FB0190,BEN0190,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nairobi Vision Drive,Nairobi,60+,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0191,BEN0191,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Meru Outreach,Meru,60+,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0192,BEN0192,2026-05-24,I have not had time to use them regularly,neutral,Nairobi Vision Drive,Nairobi,13-17,Male,0.0,0.0769,neutral,none
+FB0193,BEN0193,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,13-17,Female,0.52,1.0,positive,none
+FB0194,BEN0194,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Meru Outreach,Meru,13-17,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0195,BEN0195,2026-05-24,"They are okay, not sure if they help much",neutral,Nairobi Vision Drive,Nairobi,36-60,Female,0.15,0.5296,positive,none
+FB0196,BEN0196,2026-05-24,I lost them and cannot afford to replace,negative,Meru Outreach,Meru,18-35,Male,0.0,0.0,neutral,loss
+FB0197,BEN0197,2026-05-24,Still getting used to wearing glasses,neutral,Meru Outreach,Meru,36-60,Female,0.0,0.0,neutral,none
+FB0198,BEN0198,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nakuru EyeCare,Nakuru,60+,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0199,BEN0199,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nairobi Vision Drive,Nairobi,18-35,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0200,BEN0200,2026-05-24,"They give me headaches, I stopped wearing them",negative,Nairobi Vision Drive,Nairobi,36-60,Male,0.0,0.0,neutral,comfort
+FB0201,BEN0201,2026-05-24,My child is doing better in school since getting glasses,positive,Nakuru EyeCare,Nakuru,5-12,Male,0.5,0.5,positive,improvement
+FB0202,BEN0202,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,36-60,Male,0.52,1.0,positive,none
+FB0203,BEN0203,2026-05-24,My vision seems the same with or without,neutral,Meru Outreach,Meru,60+,Male,0.0,0.125,neutral,none
+FB0204,BEN0204,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Nakuru EyeCare,Nakuru,36-60,Male,-0.975,0.975,negative,breakage
+FB0205,BEN0205,2026-05-24,The glasses fit well and I wear them every day,positive,Kisumu Sight Camp,Kisumu,13-17,Female,0.4,0.4,positive,none
+FB0206,BEN0206,2026-05-24,Children at school laugh at me when I wear them,negative,Nakuru EyeCare,Nakuru,5-12,Male,0.3,0.1,positive,stigma
+FB0207,BEN0207,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nakuru EyeCare,Nakuru,5-12,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0208,BEN0208,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Meru Outreach,Meru,60+,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0209,BEN0209,2026-05-24,The glasses fit well and I wear them every day,positive,Nakuru EyeCare,Nakuru,36-60,Male,0.4,0.4,positive,none
+FB0210,BEN0210,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Kisumu Sight Camp,Kisumu,36-60,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0211,BEN0211,2026-05-24,My child is doing better in school since getting glasses,positive,Nairobi Vision Drive,Nairobi,18-35,Female,0.5,0.5,positive,improvement
+FB0212,BEN0212,2026-05-24,The frame is too tight and hurts my ears,negative,Meru Outreach,Meru,5-12,Female,-0.1786,0.2857,negative,comfort
+FB0213,BEN0213,2026-05-24,The frame is too tight and hurts my ears,negative,Nakuru EyeCare,Nakuru,13-17,Female,-0.1786,0.2857,negative,comfort
+FB0214,BEN0214,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Meru Outreach,Meru,18-35,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0215,BEN0215,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Meru Outreach,Meru,13-17,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0216,BEN0216,2026-05-24,My vision seems the same with or without,neutral,Kisumu Sight Camp,Kisumu,36-60,Male,0.0,0.125,neutral,none
+FB0217,BEN0217,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nakuru EyeCare,Nakuru,36-60,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0218,BEN0218,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,5-12,Male,0.52,1.0,positive,none
+FB0219,BEN0219,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nairobi Vision Drive,Nairobi,36-60,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0220,BEN0220,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,13-17,Female,0.52,1.0,positive,none
+FB0221,BEN0221,2026-05-24,The glasses fit well and I wear them every day,positive,Nairobi Vision Drive,Nairobi,36-60,Female,0.4,0.4,positive,none
+FB0222,BEN0222,2026-05-24,The glasses fit well and I wear them every day,positive,Nakuru EyeCare,Nakuru,5-12,Female,0.4,0.4,positive,none
+FB0223,BEN0223,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Meru Outreach,Meru,36-60,Male,-0.975,0.975,negative,breakage
+FB0224,BEN0224,2026-05-24,Children at school laugh at me when I wear them,negative,Kisumu Sight Camp,Kisumu,18-35,Male,0.3,0.1,positive,stigma
+FB0225,BEN0225,2026-05-24,My vision seems the same with or without,neutral,Nakuru EyeCare,Nakuru,5-12,Male,0.0,0.125,neutral,none
+FB0226,BEN0226,2026-05-24,Still getting used to wearing glasses,neutral,Kisumu Sight Camp,Kisumu,18-35,Male,0.0,0.0,neutral,none
+FB0227,BEN0227,2026-05-24,The frame is too tight and hurts my ears,negative,Meru Outreach,Meru,5-12,Female,-0.1786,0.2857,negative,comfort
+FB0228,BEN0228,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,36-60,Male,0.5,0.5,positive,improvement
+FB0229,BEN0229,2026-05-24,The glasses fit well and I wear them every day,positive,Nakuru EyeCare,Nakuru,60+,Male,0.4,0.4,positive,none
+FB0230,BEN0230,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Kisumu Sight Camp,Kisumu,5-12,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0231,BEN0231,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nakuru EyeCare,Nakuru,60+,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0232,BEN0232,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nakuru EyeCare,Nakuru,18-35,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0233,BEN0233,2026-05-24,I have not had time to use them regularly,neutral,Nairobi Vision Drive,Nairobi,36-60,Female,0.0,0.0769,neutral,none
+FB0234,BEN0234,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nairobi Vision Drive,Nairobi,36-60,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0235,BEN0235,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,18-35,Female,0.52,1.0,positive,none
+FB0236,BEN0236,2026-05-24,My child is doing better in school since getting glasses,positive,Kisumu Sight Camp,Kisumu,36-60,Female,0.5,0.5,positive,improvement
+FB0237,BEN0237,2026-05-24,Children at school laugh at me when I wear them,negative,Kisumu Sight Camp,Kisumu,36-60,Female,0.3,0.1,positive,stigma
+FB0238,BEN0238,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Meru Outreach,Meru,5-12,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0239,BEN0239,2026-05-24,I lost them and cannot afford to replace,negative,Nairobi Vision Drive,Nairobi,60+,Male,0.0,0.0,neutral,loss
+FB0240,BEN0240,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,13-17,Female,0.5,0.5,positive,improvement
+FB0241,BEN0241,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Kisumu Sight Camp,Kisumu,60+,Female,-0.975,0.975,negative,breakage
+FB0242,BEN0242,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nairobi Vision Drive,Nairobi,5-12,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0243,BEN0243,2026-05-24,My child is doing better in school since getting glasses,positive,Nairobi Vision Drive,Nairobi,60+,Female,0.5,0.5,positive,improvement
+FB0244,BEN0244,2026-05-24,My child is doing better in school since getting glasses,positive,Nairobi Vision Drive,Nairobi,18-35,Female,0.5,0.5,positive,improvement
+FB0245,BEN0245,2026-05-24,I lost them and cannot afford to replace,negative,Kisumu Sight Camp,Kisumu,13-17,Male,0.0,0.0,neutral,loss
+FB0246,BEN0246,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Meru Outreach,Meru,13-17,Female,0.52,1.0,positive,none
+FB0247,BEN0247,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Meru Outreach,Meru,18-35,Male,-0.975,0.975,negative,breakage
+FB0248,BEN0248,2026-05-24,The glasses fit well and I wear them every day,positive,Nairobi Vision Drive,Nairobi,13-17,Male,0.4,0.4,positive,none
+FB0249,BEN0249,2026-05-24,"They give me headaches, I stopped wearing them",negative,Meru Outreach,Meru,5-12,Female,0.0,0.0,neutral,comfort
+FB0250,BEN0250,2026-05-24,I wear them sometimes when reading,neutral,Meru Outreach,Meru,60+,Male,0.0,0.0,neutral,none
+FB0251,BEN0251,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Meru Outreach,Meru,18-35,Female,0.52,1.0,positive,none
+FB0252,BEN0252,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,13-17,Female,0.52,1.0,positive,none
+FB0253,BEN0253,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Meru Outreach,Meru,60+,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0254,BEN0254,2026-05-24,Still getting used to wearing glasses,neutral,Nakuru EyeCare,Nakuru,18-35,Female,0.0,0.0,neutral,none
+FB0255,BEN0255,2026-05-24,My vision seems the same with or without,neutral,Kisumu Sight Camp,Kisumu,5-12,Male,0.0,0.125,neutral,none
+FB0256,BEN0256,2026-05-24,My child is doing better in school since getting glasses,positive,Nakuru EyeCare,Nakuru,5-12,Male,0.5,0.5,positive,improvement
+FB0257,BEN0257,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Kisumu Sight Camp,Kisumu,36-60,Female,0.52,1.0,positive,none
+FB0258,BEN0258,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Nakuru EyeCare,Nakuru,60+,Male,-0.975,0.975,negative,breakage
+FB0259,BEN0259,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nairobi Vision Drive,Nairobi,36-60,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0260,BEN0260,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,18-35,Male,0.52,1.0,positive,none
+FB0261,BEN0261,2026-05-24,My child is doing better in school since getting glasses,positive,Nakuru EyeCare,Nakuru,13-17,Female,0.5,0.5,positive,improvement
+FB0262,BEN0262,2026-05-24,The glasses fit well and I wear them every day,positive,Meru Outreach,Meru,60+,Female,0.4,0.4,positive,none
+FB0263,BEN0263,2026-05-24,The glasses fit well and I wear them every day,positive,Nakuru EyeCare,Nakuru,18-35,Male,0.4,0.4,positive,none
+FB0264,BEN0264,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nakuru EyeCare,Nakuru,5-12,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0265,BEN0265,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nairobi Vision Drive,Nairobi,18-35,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0266,BEN0266,2026-05-24,The frame is too tight and hurts my ears,negative,Kisumu Sight Camp,Kisumu,5-12,Male,-0.1786,0.2857,negative,comfort
+FB0267,BEN0267,2026-05-24,I wear them sometimes when reading,neutral,Kisumu Sight Camp,Kisumu,18-35,Male,0.0,0.0,neutral,none
+FB0268,BEN0268,2026-05-24,I have not had time to use them regularly,neutral,Meru Outreach,Meru,13-17,Male,0.0,0.0769,neutral,none
+FB0269,BEN0269,2026-05-24,The glasses fit well and I wear them every day,positive,Kisumu Sight Camp,Kisumu,5-12,Male,0.4,0.4,positive,none
+FB0270,BEN0270,2026-05-24,"They are okay, not sure if they help much",neutral,Nairobi Vision Drive,Nairobi,18-35,Male,0.15,0.5296,positive,none
+FB0271,BEN0271,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,13-17,Female,0.52,1.0,positive,none
+FB0272,BEN0272,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Kisumu Sight Camp,Kisumu,36-60,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0273,BEN0273,2026-05-24,"They are okay, not sure if they help much",neutral,Nakuru EyeCare,Nakuru,36-60,Female,0.15,0.5296,positive,none
+FB0274,BEN0274,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nakuru EyeCare,Nakuru,60+,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0275,BEN0275,2026-05-24,The glasses fit well and I wear them every day,positive,Meru Outreach,Meru,36-60,Male,0.4,0.4,positive,none
+FB0276,BEN0276,2026-05-24,I have not had time to use them regularly,neutral,Nakuru EyeCare,Nakuru,36-60,Female,0.0,0.0769,neutral,none
+FB0277,BEN0277,2026-05-24,My child is doing better in school since getting glasses,positive,Nakuru EyeCare,Nakuru,36-60,Male,0.5,0.5,positive,improvement
+FB0278,BEN0278,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,60+,Male,0.5,0.5,positive,improvement
+FB0279,BEN0279,2026-05-24,Children at school laugh at me when I wear them,negative,Kisumu Sight Camp,Kisumu,18-35,Female,0.3,0.1,positive,stigma
+FB0280,BEN0280,2026-05-24,I have not had time to use them regularly,neutral,Meru Outreach,Meru,36-60,Female,0.0,0.0769,neutral,none
+FB0281,BEN0281,2026-05-24,I lost them and cannot afford to replace,negative,Nairobi Vision Drive,Nairobi,60+,Male,0.0,0.0,neutral,loss
+FB0282,BEN0282,2026-05-24,Still getting used to wearing glasses,neutral,Nakuru EyeCare,Nakuru,13-17,Female,0.0,0.0,neutral,none
+FB0283,BEN0283,2026-05-24,"They are okay, not sure if they help much",neutral,Nakuru EyeCare,Nakuru,36-60,Female,0.15,0.5296,positive,none
+FB0284,BEN0284,2026-05-24,I lost them and cannot afford to replace,negative,Meru Outreach,Meru,36-60,Female,0.0,0.0,neutral,loss
+FB0285,BEN0285,2026-05-24,I have not had time to use them regularly,neutral,Meru Outreach,Meru,13-17,Female,0.0,0.0769,neutral,none
+FB0286,BEN0286,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nairobi Vision Drive,Nairobi,5-12,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0287,BEN0287,2026-05-24,I wear them sometimes when reading,neutral,Nairobi Vision Drive,Nairobi,18-35,Male,0.0,0.0,neutral,none
+FB0288,BEN0288,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,5-12,Female,0.5,0.5,positive,improvement
+FB0289,BEN0289,2026-05-24,"They give me headaches, I stopped wearing them",negative,Nakuru EyeCare,Nakuru,5-12,Female,0.0,0.0,neutral,comfort
+FB0290,BEN0290,2026-05-24,Still getting used to wearing glasses,neutral,Meru Outreach,Meru,5-12,Male,0.0,0.0,neutral,none
+FB0291,BEN0291,2026-05-24,I have not had time to use them regularly,neutral,Nakuru EyeCare,Nakuru,13-17,Male,0.0,0.0769,neutral,none
+FB0292,BEN0292,2026-05-24,The glasses fit well and I wear them every day,positive,Meru Outreach,Meru,5-12,Female,0.4,0.4,positive,none
+FB0293,BEN0293,2026-05-24,My child is doing better in school since getting glasses,positive,Nakuru EyeCare,Nakuru,60+,Male,0.5,0.5,positive,improvement
+FB0294,BEN0294,2026-05-24,My child is doing better in school since getting glasses,positive,Nairobi Vision Drive,Nairobi,13-17,Female,0.5,0.5,positive,improvement
+FB0295,BEN0295,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Meru Outreach,Meru,18-35,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0296,BEN0296,2026-05-24,I lost them and cannot afford to replace,negative,Kisumu Sight Camp,Kisumu,60+,Female,0.0,0.0,neutral,loss
+FB0297,BEN0297,2026-05-24,Children at school laugh at me when I wear them,negative,Kisumu Sight Camp,Kisumu,5-12,Male,0.3,0.1,positive,stigma
+FB0298,BEN0298,2026-05-24,Children at school laugh at me when I wear them,negative,Nakuru EyeCare,Nakuru,36-60,Female,0.3,0.1,positive,stigma
+FB0299,BEN0299,2026-05-24,"They give me headaches, I stopped wearing them",negative,Kisumu Sight Camp,Kisumu,18-35,Female,0.0,0.0,neutral,comfort
+FB0300,BEN0300,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,5-12,Male,0.52,1.0,positive,none
+FB0301,BEN0301,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nairobi Vision Drive,Nairobi,5-12,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0302,BEN0302,2026-05-24,The glasses fit well and I wear them every day,positive,Nakuru EyeCare,Nakuru,36-60,Female,0.4,0.4,positive,none
+FB0303,BEN0303,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Meru Outreach,Meru,13-17,Male,0.52,1.0,positive,none
+FB0304,BEN0304,2026-05-24,My child is doing better in school since getting glasses,positive,Nakuru EyeCare,Nakuru,5-12,Female,0.5,0.5,positive,improvement
+FB0305,BEN0305,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,5-12,Male,0.5,0.5,positive,improvement
+FB0306,BEN0306,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nairobi Vision Drive,Nairobi,5-12,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0307,BEN0307,2026-05-24,Still getting used to wearing glasses,neutral,Kisumu Sight Camp,Kisumu,13-17,Female,0.0,0.0,neutral,none
+FB0308,BEN0308,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,5-12,Male,0.5,0.5,positive,improvement
+FB0309,BEN0309,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Nakuru EyeCare,Nakuru,13-17,Male,-0.975,0.975,negative,breakage
+FB0310,BEN0310,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Kisumu Sight Camp,Kisumu,60+,Female,0.52,1.0,positive,none
+FB0311,BEN0311,2026-05-24,Still getting used to wearing glasses,neutral,Nakuru EyeCare,Nakuru,5-12,Female,0.0,0.0,neutral,none
+FB0312,BEN0312,2026-05-24,The frame is too tight and hurts my ears,negative,Nakuru EyeCare,Nakuru,5-12,Female,-0.1786,0.2857,negative,comfort
+FB0313,BEN0313,2026-05-24,Still getting used to wearing glasses,neutral,Nakuru EyeCare,Nakuru,36-60,Female,0.0,0.0,neutral,none
+FB0314,BEN0314,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nakuru EyeCare,Nakuru,5-12,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0315,BEN0315,2026-05-24,The frame is too tight and hurts my ears,negative,Nakuru EyeCare,Nakuru,18-35,Male,-0.1786,0.2857,negative,comfort
+FB0316,BEN0316,2026-05-24,The frame is too tight and hurts my ears,negative,Nairobi Vision Drive,Nairobi,13-17,Female,-0.1786,0.2857,negative,comfort
+FB0317,BEN0317,2026-05-24,I lost them and cannot afford to replace,negative,Nairobi Vision Drive,Nairobi,36-60,Female,0.0,0.0,neutral,loss
+FB0318,BEN0318,2026-05-24,I lost them and cannot afford to replace,negative,Kisumu Sight Camp,Kisumu,18-35,Male,0.0,0.0,neutral,loss
+FB0319,BEN0319,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Nairobi Vision Drive,Nairobi,60+,Male,-0.975,0.975,negative,breakage
+FB0320,BEN0320,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Meru Outreach,Meru,13-17,Male,0.52,1.0,positive,none
+FB0321,BEN0321,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Kisumu Sight Camp,Kisumu,18-35,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0322,BEN0322,2026-05-24,"They are okay, not sure if they help much",neutral,Kisumu Sight Camp,Kisumu,5-12,Male,0.15,0.5296,positive,none
+FB0323,BEN0323,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,60+,Female,0.52,1.0,positive,none
+FB0324,BEN0324,2026-05-24,I wear them sometimes when reading,neutral,Meru Outreach,Meru,13-17,Female,0.0,0.0,neutral,none
+FB0325,BEN0325,2026-05-24,I lost them and cannot afford to replace,negative,Nakuru EyeCare,Nakuru,36-60,Female,0.0,0.0,neutral,loss
+FB0326,BEN0326,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Nairobi Vision Drive,Nairobi,18-35,Male,-0.975,0.975,negative,breakage
+FB0327,BEN0327,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,36-60,Male,0.52,1.0,positive,none
+FB0328,BEN0328,2026-05-24,The glasses fit well and I wear them every day,positive,Meru Outreach,Meru,18-35,Male,0.4,0.4,positive,none
+FB0329,BEN0329,2026-05-24,"They give me headaches, I stopped wearing them",negative,Nakuru EyeCare,Nakuru,36-60,Male,0.0,0.0,neutral,comfort
+FB0330,BEN0330,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Kisumu Sight Camp,Kisumu,18-35,Female,0.52,1.0,positive,none
+FB0331,BEN0331,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nairobi Vision Drive,Nairobi,36-60,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0332,BEN0332,2026-05-24,Children at school laugh at me when I wear them,negative,Nairobi Vision Drive,Nairobi,60+,Male,0.3,0.1,positive,stigma
+FB0333,BEN0333,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Kisumu Sight Camp,Kisumu,36-60,Female,0.52,1.0,positive,none
+FB0334,BEN0334,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Meru Outreach,Meru,18-35,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0335,BEN0335,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nakuru EyeCare,Nakuru,18-35,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0336,BEN0336,2026-05-24,My vision seems the same with or without,neutral,Nairobi Vision Drive,Nairobi,18-35,Male,0.0,0.125,neutral,none
+FB0337,BEN0337,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Meru Outreach,Meru,18-35,Male,0.52,1.0,positive,none
+FB0338,BEN0338,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nairobi Vision Drive,Nairobi,60+,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0339,BEN0339,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Meru Outreach,Meru,36-60,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0340,BEN0340,2026-05-24,"They are okay, not sure if they help much",neutral,Meru Outreach,Meru,60+,Female,0.15,0.5296,positive,none
+FB0341,BEN0341,2026-05-24,I wear them sometimes when reading,neutral,Kisumu Sight Camp,Kisumu,60+,Male,0.0,0.0,neutral,none
+FB0342,BEN0342,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,5-12,Female,0.5,0.5,positive,improvement
+FB0343,BEN0343,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Kisumu Sight Camp,Kisumu,13-17,Female,-0.975,0.975,negative,breakage
+FB0344,BEN0344,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Kisumu Sight Camp,Kisumu,13-17,Male,0.52,1.0,positive,none
+FB0345,BEN0345,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Nairobi Vision Drive,Nairobi,18-35,Male,-0.975,0.975,negative,breakage
+FB0346,BEN0346,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Meru Outreach,Meru,60+,Male,0.52,1.0,positive,none
+FB0347,BEN0347,2026-05-24,I lost them and cannot afford to replace,negative,Kisumu Sight Camp,Kisumu,13-17,Male,0.0,0.0,neutral,loss
+FB0348,BEN0348,2026-05-24,Children at school laugh at me when I wear them,negative,Nakuru EyeCare,Nakuru,5-12,Female,0.3,0.1,positive,stigma
+FB0349,BEN0349,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Kisumu Sight Camp,Kisumu,36-60,Female,0.52,1.0,positive,none
+FB0350,BEN0350,2026-05-24,My child is doing better in school since getting glasses,positive,Kisumu Sight Camp,Kisumu,60+,Male,0.5,0.5,positive,improvement
+FB0351,BEN0351,2026-05-24,My vision seems the same with or without,neutral,Nakuru EyeCare,Nakuru,13-17,Female,0.0,0.125,neutral,none
+FB0352,BEN0352,2026-05-24,"They are okay, not sure if they help much",neutral,Nakuru EyeCare,Nakuru,18-35,Female,0.15,0.5296,positive,none
+FB0353,BEN0353,2026-05-24,My child is doing better in school since getting glasses,positive,Kisumu Sight Camp,Kisumu,13-17,Male,0.5,0.5,positive,improvement
+FB0354,BEN0354,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nairobi Vision Drive,Nairobi,36-60,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0355,BEN0355,2026-05-24,The glasses fit well and I wear them every day,positive,Nairobi Vision Drive,Nairobi,18-35,Male,0.4,0.4,positive,none
+FB0356,BEN0356,2026-05-24,The frame is too tight and hurts my ears,negative,Meru Outreach,Meru,36-60,Male,-0.1786,0.2857,negative,comfort
+FB0357,BEN0357,2026-05-24,My child is doing better in school since getting glasses,positive,Nairobi Vision Drive,Nairobi,13-17,Female,0.5,0.5,positive,improvement
+FB0358,BEN0358,2026-05-24,My child is doing better in school since getting glasses,positive,Nairobi Vision Drive,Nairobi,36-60,Male,0.5,0.5,positive,improvement
+FB0359,BEN0359,2026-05-24,I wear them sometimes when reading,neutral,Meru Outreach,Meru,13-17,Female,0.0,0.0,neutral,none
+FB0360,BEN0360,2026-05-24,"They give me headaches, I stopped wearing them",negative,Meru Outreach,Meru,13-17,Male,0.0,0.0,neutral,comfort
+FB0361,BEN0361,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,18-35,Male,0.52,1.0,positive,none
+FB0362,BEN0362,2026-05-24,My vision seems the same with or without,neutral,Nairobi Vision Drive,Nairobi,18-35,Female,0.0,0.125,neutral,none
+FB0363,BEN0363,2026-05-24,My vision seems the same with or without,neutral,Nakuru EyeCare,Nakuru,36-60,Male,0.0,0.125,neutral,none
+FB0364,BEN0364,2026-05-24,"They are okay, not sure if they help much",neutral,Nairobi Vision Drive,Nairobi,18-35,Male,0.15,0.5296,positive,none
+FB0365,BEN0365,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,5-12,Female,0.52,1.0,positive,none
+FB0366,BEN0366,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Meru Outreach,Meru,5-12,Male,0.52,1.0,positive,none
+FB0367,BEN0367,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nakuru EyeCare,Nakuru,60+,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0368,BEN0368,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nairobi Vision Drive,Nairobi,36-60,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0369,BEN0369,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Kisumu Sight Camp,Kisumu,18-35,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0370,BEN0370,2026-05-24,"They are okay, not sure if they help much",neutral,Meru Outreach,Meru,13-17,Female,0.15,0.5296,positive,none
+FB0371,BEN0371,2026-05-24,My child is doing better in school since getting glasses,positive,Nairobi Vision Drive,Nairobi,60+,Female,0.5,0.5,positive,improvement
+FB0372,BEN0372,2026-05-24,The glasses fit well and I wear them every day,positive,Nairobi Vision Drive,Nairobi,36-60,Female,0.4,0.4,positive,none
+FB0373,BEN0373,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nakuru EyeCare,Nakuru,18-35,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0374,BEN0374,2026-05-24,I lost them and cannot afford to replace,negative,Meru Outreach,Meru,5-12,Female,0.0,0.0,neutral,loss
+FB0375,BEN0375,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nairobi Vision Drive,Nairobi,60+,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0376,BEN0376,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,18-35,Female,0.52,1.0,positive,none
+FB0377,BEN0377,2026-05-24,"They are okay, not sure if they help much",neutral,Nakuru EyeCare,Nakuru,36-60,Male,0.15,0.5296,positive,none
+FB0378,BEN0378,2026-05-24,I lost them and cannot afford to replace,negative,Nairobi Vision Drive,Nairobi,36-60,Male,0.0,0.0,neutral,loss
+FB0379,BEN0379,2026-05-24,I lost them and cannot afford to replace,negative,Kisumu Sight Camp,Kisumu,5-12,Male,0.0,0.0,neutral,loss
+FB0380,BEN0380,2026-05-24,I lost them and cannot afford to replace,negative,Meru Outreach,Meru,18-35,Female,0.0,0.0,neutral,loss
+FB0381,BEN0381,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Meru Outreach,Meru,5-12,Male,0.52,1.0,positive,none
+FB0382,BEN0382,2026-05-24,"They give me headaches, I stopped wearing them",negative,Meru Outreach,Meru,5-12,Female,0.0,0.0,neutral,comfort
+FB0383,BEN0383,2026-05-24,I wear them sometimes when reading,neutral,Nairobi Vision Drive,Nairobi,18-35,Female,0.0,0.0,neutral,none
+FB0384,BEN0384,2026-05-24,"They give me headaches, I stopped wearing them",negative,Nakuru EyeCare,Nakuru,36-60,Female,0.0,0.0,neutral,comfort
+FB0385,BEN0385,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,36-60,Female,0.52,1.0,positive,none
+FB0386,BEN0386,2026-05-24,Still getting used to wearing glasses,neutral,Nairobi Vision Drive,Nairobi,36-60,Male,0.0,0.0,neutral,none
+FB0387,BEN0387,2026-05-24,I wear them sometimes when reading,neutral,Kisumu Sight Camp,Kisumu,60+,Female,0.0,0.0,neutral,none
+FB0388,BEN0388,2026-05-24,My child is doing better in school since getting glasses,positive,Nairobi Vision Drive,Nairobi,5-12,Female,0.5,0.5,positive,improvement
+FB0389,BEN0389,2026-05-24,The glasses fit well and I wear them every day,positive,Meru Outreach,Meru,36-60,Female,0.4,0.4,positive,none
+FB0390,BEN0390,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,18-35,Female,0.52,1.0,positive,none
+FB0391,BEN0391,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,60+,Female,0.5,0.5,positive,improvement
+FB0392,BEN0392,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Nairobi Vision Drive,Nairobi,5-12,Female,-0.975,0.975,negative,breakage
+FB0393,BEN0393,2026-05-24,I lost them and cannot afford to replace,negative,Kisumu Sight Camp,Kisumu,5-12,Male,0.0,0.0,neutral,loss
+FB0394,BEN0394,2026-05-24,Still getting used to wearing glasses,neutral,Nairobi Vision Drive,Nairobi,13-17,Male,0.0,0.0,neutral,none
+FB0395,BEN0395,2026-05-24,I lost them and cannot afford to replace,negative,Meru Outreach,Meru,18-35,Female,0.0,0.0,neutral,loss
+FB0396,BEN0396,2026-05-24,I have not had time to use them regularly,neutral,Kisumu Sight Camp,Kisumu,36-60,Female,0.0,0.0769,neutral,none
+FB0397,BEN0397,2026-05-24,The glasses fit well and I wear them every day,positive,Nakuru EyeCare,Nakuru,5-12,Male,0.4,0.4,positive,none
+FB0398,BEN0398,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nakuru EyeCare,Nakuru,18-35,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0399,BEN0399,2026-05-24,I have not had time to use them regularly,neutral,Nairobi Vision Drive,Nairobi,5-12,Male,0.0,0.0769,neutral,none
+FB0400,BEN0400,2026-05-24,My vision seems the same with or without,neutral,Nakuru EyeCare,Nakuru,60+,Male,0.0,0.125,neutral,none
+FB0401,BEN0401,2026-05-24,I lost them and cannot afford to replace,negative,Meru Outreach,Meru,36-60,Male,0.0,0.0,neutral,loss
+FB0402,BEN0402,2026-05-24,The frame is too tight and hurts my ears,negative,Nakuru EyeCare,Nakuru,13-17,Male,-0.1786,0.2857,negative,comfort
+FB0403,BEN0403,2026-05-24,My child is doing better in school since getting glasses,positive,Nairobi Vision Drive,Nairobi,36-60,Male,0.5,0.5,positive,improvement
+FB0404,BEN0404,2026-05-24,"They are okay, not sure if they help much",neutral,Nairobi Vision Drive,Nairobi,18-35,Female,0.15,0.5296,positive,none
+FB0405,BEN0405,2026-05-24,Children at school laugh at me when I wear them,negative,Meru Outreach,Meru,18-35,Male,0.3,0.1,positive,stigma
+FB0406,BEN0406,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Meru Outreach,Meru,60+,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0407,BEN0407,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Kisumu Sight Camp,Kisumu,13-17,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0408,BEN0408,2026-05-24,Children at school laugh at me when I wear them,negative,Nairobi Vision Drive,Nairobi,18-35,Female,0.3,0.1,positive,stigma
+FB0409,BEN0409,2026-05-24,The frame is too tight and hurts my ears,negative,Kisumu Sight Camp,Kisumu,60+,Male,-0.1786,0.2857,negative,comfort
+FB0410,BEN0410,2026-05-24,The glasses fit well and I wear them every day,positive,Meru Outreach,Meru,36-60,Female,0.4,0.4,positive,none
+FB0411,BEN0411,2026-05-24,My child is doing better in school since getting glasses,positive,Nakuru EyeCare,Nakuru,60+,Male,0.5,0.5,positive,improvement
+FB0412,BEN0412,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,5-12,Female,0.5,0.5,positive,improvement
+FB0413,BEN0413,2026-05-24,"They give me headaches, I stopped wearing them",negative,Meru Outreach,Meru,13-17,Male,0.0,0.0,neutral,comfort
+FB0414,BEN0414,2026-05-24,"They give me headaches, I stopped wearing them",negative,Nakuru EyeCare,Nakuru,60+,Male,0.0,0.0,neutral,comfort
+FB0415,BEN0415,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Kisumu Sight Camp,Kisumu,18-35,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0416,BEN0416,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Meru Outreach,Meru,13-17,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0417,BEN0417,2026-05-24,The glasses fit well and I wear them every day,positive,Nairobi Vision Drive,Nairobi,18-35,Male,0.4,0.4,positive,none
+FB0418,BEN0418,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Kisumu Sight Camp,Kisumu,18-35,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0419,BEN0419,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Kisumu Sight Camp,Kisumu,13-17,Female,-0.975,0.975,negative,breakage
+FB0420,BEN0420,2026-05-24,"They are okay, not sure if they help much",neutral,Nairobi Vision Drive,Nairobi,5-12,Male,0.15,0.5296,positive,none
+FB0421,BEN0421,2026-05-24,The glasses fit well and I wear them every day,positive,Kisumu Sight Camp,Kisumu,60+,Female,0.4,0.4,positive,none
+FB0422,BEN0422,2026-05-24,Still getting used to wearing glasses,neutral,Nakuru EyeCare,Nakuru,60+,Female,0.0,0.0,neutral,none
+FB0423,BEN0423,2026-05-24,I wear them sometimes when reading,neutral,Nakuru EyeCare,Nakuru,13-17,Female,0.0,0.0,neutral,none
+FB0424,BEN0424,2026-05-24,The frame is too tight and hurts my ears,negative,Nakuru EyeCare,Nakuru,5-12,Male,-0.1786,0.2857,negative,comfort
+FB0425,BEN0425,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,36-60,Female,0.52,1.0,positive,none
+FB0426,BEN0426,2026-05-24,My vision seems the same with or without,neutral,Kisumu Sight Camp,Kisumu,18-35,Male,0.0,0.125,neutral,none
+FB0427,BEN0427,2026-05-24,Still getting used to wearing glasses,neutral,Meru Outreach,Meru,18-35,Female,0.0,0.0,neutral,none
+FB0428,BEN0428,2026-05-24,The frame is too tight and hurts my ears,negative,Meru Outreach,Meru,60+,Male,-0.1786,0.2857,negative,comfort
+FB0429,BEN0429,2026-05-24,I wear them sometimes when reading,neutral,Kisumu Sight Camp,Kisumu,36-60,Male,0.0,0.0,neutral,none
+FB0430,BEN0430,2026-05-24,I have not had time to use them regularly,neutral,Nakuru EyeCare,Nakuru,13-17,Male,0.0,0.0769,neutral,none
+FB0431,BEN0431,2026-05-24,"They give me headaches, I stopped wearing them",negative,Nairobi Vision Drive,Nairobi,18-35,Female,0.0,0.0,neutral,comfort
+FB0432,BEN0432,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Kisumu Sight Camp,Kisumu,13-17,Female,-0.975,0.975,negative,breakage
+FB0433,BEN0433,2026-05-24,The glasses fit well and I wear them every day,positive,Kisumu Sight Camp,Kisumu,13-17,Female,0.4,0.4,positive,none
+FB0434,BEN0434,2026-05-24,"They give me headaches, I stopped wearing them",negative,Nakuru EyeCare,Nakuru,18-35,Female,0.0,0.0,neutral,comfort
+FB0435,BEN0435,2026-05-24,My child is doing better in school since getting glasses,positive,Nairobi Vision Drive,Nairobi,36-60,Female,0.5,0.5,positive,improvement
+FB0436,BEN0436,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Kisumu Sight Camp,Kisumu,60+,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0437,BEN0437,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,18-35,Female,0.52,1.0,positive,none
+FB0438,BEN0438,2026-05-24,Children at school laugh at me when I wear them,negative,Meru Outreach,Meru,60+,Male,0.3,0.1,positive,stigma
+FB0439,BEN0439,2026-05-24,The frame is too tight and hurts my ears,negative,Nakuru EyeCare,Nakuru,13-17,Female,-0.1786,0.2857,negative,comfort
+FB0440,BEN0440,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nakuru EyeCare,Nakuru,18-35,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0441,BEN0441,2026-05-24,I have not had time to use them regularly,neutral,Nairobi Vision Drive,Nairobi,60+,Male,0.0,0.0769,neutral,none
+FB0442,BEN0442,2026-05-24,"They give me headaches, I stopped wearing them",negative,Meru Outreach,Meru,5-12,Female,0.0,0.0,neutral,comfort
+FB0443,BEN0443,2026-05-24,"They give me headaches, I stopped wearing them",negative,Meru Outreach,Meru,60+,Male,0.0,0.0,neutral,comfort
+FB0444,BEN0444,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,36-60,Female,0.52,1.0,positive,none
+FB0445,BEN0445,2026-05-24,I have not had time to use them regularly,neutral,Meru Outreach,Meru,13-17,Male,0.0,0.0769,neutral,none
+FB0446,BEN0446,2026-05-24,The glasses fit well and I wear them every day,positive,Nairobi Vision Drive,Nairobi,5-12,Male,0.4,0.4,positive,none
+FB0447,BEN0447,2026-05-24,The glasses fit well and I wear them every day,positive,Meru Outreach,Meru,36-60,Female,0.4,0.4,positive,none
+FB0448,BEN0448,2026-05-24,The glasses fit well and I wear them every day,positive,Kisumu Sight Camp,Kisumu,18-35,Female,0.4,0.4,positive,none
+FB0449,BEN0449,2026-05-24,Children at school laugh at me when I wear them,negative,Nakuru EyeCare,Nakuru,60+,Female,0.3,0.1,positive,stigma
+FB0450,BEN0450,2026-05-24,Still getting used to wearing glasses,neutral,Nakuru EyeCare,Nakuru,60+,Female,0.0,0.0,neutral,none
+FB0451,BEN0451,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,18-35,Female,0.52,1.0,positive,none
+FB0452,BEN0452,2026-05-24,"They are okay, not sure if they help much",neutral,Nakuru EyeCare,Nakuru,60+,Female,0.15,0.5296,positive,none
+FB0453,BEN0453,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nakuru EyeCare,Nakuru,18-35,Male,0.52,1.0,positive,none
+FB0454,BEN0454,2026-05-24,I lost them and cannot afford to replace,negative,Nakuru EyeCare,Nakuru,13-17,Female,0.0,0.0,neutral,loss
+FB0455,BEN0455,2026-05-24,The glasses fit well and I wear them every day,positive,Kisumu Sight Camp,Kisumu,5-12,Male,0.4,0.4,positive,none
+FB0456,BEN0456,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nairobi Vision Drive,Nairobi,36-60,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0457,BEN0457,2026-05-24,My vision seems the same with or without,neutral,Kisumu Sight Camp,Kisumu,36-60,Male,0.0,0.125,neutral,none
+FB0458,BEN0458,2026-05-24,Children at school laugh at me when I wear them,negative,Nakuru EyeCare,Nakuru,5-12,Male,0.3,0.1,positive,stigma
+FB0459,BEN0459,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Meru Outreach,Meru,36-60,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0460,BEN0460,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Kisumu Sight Camp,Kisumu,36-60,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0461,BEN0461,2026-05-24,The glasses fit well and I wear them every day,positive,Meru Outreach,Meru,60+,Female,0.4,0.4,positive,none
+FB0462,BEN0462,2026-05-24,My vision seems the same with or without,neutral,Kisumu Sight Camp,Kisumu,18-35,Female,0.0,0.125,neutral,none
+FB0463,BEN0463,2026-05-24,I have not had time to use them regularly,neutral,Meru Outreach,Meru,18-35,Male,0.0,0.0769,neutral,none
+FB0464,BEN0464,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Meru Outreach,Meru,36-60,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0465,BEN0465,2026-05-24,The glasses fit well and I wear them every day,positive,Meru Outreach,Meru,5-12,Female,0.4,0.4,positive,none
+FB0466,BEN0466,2026-05-24,The glasses fit well and I wear them every day,positive,Meru Outreach,Meru,13-17,Female,0.4,0.4,positive,none
+FB0467,BEN0467,2026-05-24,Children at school laugh at me when I wear them,negative,Meru Outreach,Meru,5-12,Female,0.3,0.1,positive,stigma
+FB0468,BEN0468,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,36-60,Male,0.5,0.5,positive,improvement
+FB0469,BEN0469,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Meru Outreach,Meru,60+,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0470,BEN0470,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Nairobi Vision Drive,Nairobi,60+,Male,0.52,1.0,positive,none
+FB0471,BEN0471,2026-05-24,"They give me headaches, I stopped wearing them",negative,Nairobi Vision Drive,Nairobi,60+,Male,0.0,0.0,neutral,comfort
+FB0472,BEN0472,2026-05-24,The glasses fit well and I wear them every day,positive,Nairobi Vision Drive,Nairobi,5-12,Female,0.4,0.4,positive,none
+FB0473,BEN0473,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nakuru EyeCare,Nakuru,5-12,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0474,BEN0474,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Kisumu Sight Camp,Kisumu,36-60,Female,-0.975,0.975,negative,breakage
+FB0475,BEN0475,2026-05-24,The glasses fit well and I wear them every day,positive,Kisumu Sight Camp,Kisumu,18-35,Female,0.4,0.4,positive,none
+FB0476,BEN0476,2026-05-24,The glasses fit well and I wear them every day,positive,Nairobi Vision Drive,Nairobi,5-12,Male,0.4,0.4,positive,none
+FB0477,BEN0477,2026-05-24,The glasses fit well and I wear them every day,positive,Kisumu Sight Camp,Kisumu,36-60,Male,0.4,0.4,positive,none
+FB0478,BEN0478,2026-05-24,Children at school laugh at me when I wear them,negative,Nakuru EyeCare,Nakuru,36-60,Male,0.3,0.1,positive,stigma
+FB0479,BEN0479,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nairobi Vision Drive,Nairobi,5-12,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0480,BEN0480,2026-05-24,My vision seems the same with or without,neutral,Meru Outreach,Meru,18-35,Female,0.0,0.125,neutral,none
+FB0481,BEN0481,2026-05-24,My child is doing better in school since getting glasses,positive,Kisumu Sight Camp,Kisumu,60+,Female,0.5,0.5,positive,improvement
+FB0482,BEN0482,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Kisumu Sight Camp,Kisumu,5-12,Female,0.15,0.2917,positive,"gratitude, improvement"
+FB0483,BEN0483,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Nakuru EyeCare,Nakuru,18-35,Male,0.15,0.2917,positive,"gratitude, improvement"
+FB0484,BEN0484,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Meru Outreach,Meru,18-35,Male,0.52,1.0,positive,none
+FB0485,BEN0485,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Nakuru EyeCare,Nakuru,36-60,Female,0.8,0.75,positive,"gratitude, improvement"
+FB0486,BEN0486,2026-05-24,Still getting used to wearing glasses,neutral,Nakuru EyeCare,Nakuru,5-12,Male,0.0,0.0,neutral,none
+FB0487,BEN0487,2026-05-24,"They give me headaches, I stopped wearing them",negative,Nakuru EyeCare,Nakuru,18-35,Male,0.0,0.0,neutral,comfort
+FB0488,BEN0488,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,36-60,Male,0.5,0.5,positive,improvement
+FB0489,BEN0489,2026-05-24,I lost them and cannot afford to replace,negative,Meru Outreach,Meru,18-35,Female,0.0,0.0,neutral,loss
+FB0490,BEN0490,2026-05-24,"Very comfortable, I forget I am wearing them",positive,Meru Outreach,Meru,18-35,Male,0.52,1.0,positive,none
+FB0491,BEN0491,2026-05-24,"The glasses broke after two weeks, very disappointed",negative,Nairobi Vision Drive,Nairobi,36-60,Female,-0.975,0.975,negative,breakage
+FB0492,BEN0492,2026-05-24,Still getting used to wearing glasses,neutral,Nakuru EyeCare,Nakuru,60+,Female,0.0,0.0,neutral,none
+FB0493,BEN0493,2026-05-24,The glasses fit well and I wear them every day,positive,Meru Outreach,Meru,18-35,Male,0.4,0.4,positive,none
+FB0494,BEN0494,2026-05-24,The frame is too tight and hurts my ears,negative,Kisumu Sight Camp,Kisumu,36-60,Male,-0.1786,0.2857,negative,comfort
+FB0495,BEN0495,2026-05-24,My child is doing better in school since getting glasses,positive,Meru Outreach,Meru,36-60,Female,0.5,0.5,positive,improvement
+FB0496,BEN0496,2026-05-24,"My eyesight has improved greatly, I am grateful",positive,Kisumu Sight Camp,Kisumu,60+,Male,0.8,0.75,positive,"gratitude, improvement"
+FB0497,BEN0497,2026-05-24,The glasses fit well and I wear them every day,positive,Meru Outreach,Meru,5-12,Male,0.4,0.4,positive,none
+FB0498,BEN0498,2026-05-24,The glasses fit well and I wear them every day,positive,Kisumu Sight Camp,Kisumu,60+,Male,0.4,0.4,positive,none
+FB0499,BEN0499,2026-05-24,"They give me headaches, I stopped wearing them",negative,Meru Outreach,Meru,60+,Female,0.0,0.0,neutral,comfort
+FB0500,BEN0500,2026-05-24,"I can now read the bible clearly, thank you so much",positive,Kisumu Sight Camp,Kisumu,60+,Female,0.15,0.2917,positive,"gratitude, improvement"

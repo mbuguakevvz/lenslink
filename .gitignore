@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# DuckDB database (large binary)
+data/lenslink.duckdb
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/

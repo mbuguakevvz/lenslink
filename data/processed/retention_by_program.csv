@@ -1,0 +1,13 @@
+program_name,weeks_since_enrollment,cohort_size,retained,retention_pct
+Kisumu Sight Camp,4,114,78.0,68.42
+Kisumu Sight Camp,12,52,38.0,73.08
+Kisumu Sight Camp,24,13,13.0,100.0
+Meru Outreach,4,125,105.0,84.0
+Meru Outreach,12,74,61.0,82.43
+Meru Outreach,24,29,20.0,68.97
+Nairobi Vision Drive,4,132,102.0,77.27
+Nairobi Vision Drive,12,69,51.0,73.91
+Nairobi Vision Drive,24,27,22.0,81.48
+Nakuru EyeCare,4,129,100.0,77.52
+Nakuru EyeCare,12,62,45.0,72.58
+Nakuru EyeCare,24,22,15.0,68.18
