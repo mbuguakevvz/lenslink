@@ -2,24 +2,25 @@ import streamlit as st
 import duckdb
 import pandas as pd
 import plotly.express as px
-import plotly.graph_objects as go
 from pathlib import Path
 
-# ── Config ────────────────────────────────────────────────
-DB_PATH = "data/lenslink.duckdb"
 st.set_page_config(
     page_title="LensLink Dashboard",
     page_icon="👓",
     layout="wide"
 )
 
+# ── Load DB: local file or in-memory for cloud ────────────
 @st.cache_resource
-def get_connection():
-    return duckdb.connect(DB_PATH, read_only=True)
+def load_db():
+    DB_PATH = "data/lenslink.duckdb"
+    if Path(DB_PATH).exists():
+        return duckdb.connect(DB_PATH, read_only=True)
+    else:
+        from dashboard.bootstrap import build_db
+        return build_db()
 
-@st.cache_data
-def load_data():
-    con = duckdb.connect(DB_PATH, read_only=True)
+con = load_db()
 
     scorecard   = con.execute("SELECT * FROM mart.adherence_by_program").fetchdf()
     dropout     = con.execute("SELECT * FROM mart.dropout_analysis").fetchdf()
