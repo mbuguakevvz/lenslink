@@ -1,0 +1,28 @@
+[0m11:18:00.566139 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000173DAB29E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000173DBBBD060>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000173DBBBE440>]}
+
+
+============================== 11:18:00.572650 | b6f7c5a1-034f-4afb-aef3-c8fea57c28a8 ==============================
+[0m11:18:00.572650 [info ] [MainThread]: Running with dbt=1.11.11
+[0m11:18:00.574645 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init lenslink_dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m11:18:00.624801 [debug] [MainThread]: Starter project path: C:\Users\user\lenslink\venv\lib\site-packages\dbt\include\starter_project
+[0m11:18:00.730516 [info ] [MainThread]: 
+Your new dbt project "lenslink_dbt" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:18:00.731513 [info ] [MainThread]: Setting up your profile.
+[0m11:18:05.500608 [debug] [MainThread]: Command `dbt init` succeeded at 11:18:05.500608 after 5.14 seconds
+[0m11:18:05.501608 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000173DAB29E40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000173DBC28730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000173DBC18610>]}
+[0m11:18:05.502605 [debug] [MainThread]: Flushing usage events
+[0m11:18:07.054183 [debug] [MainThread]: An error was encountered while trying to flush usage events

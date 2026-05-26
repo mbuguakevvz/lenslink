@@ -1,0 +1,41 @@
+version: 2
+
+models:
+  - name: stg_beneficiaries
+    description: "Cleaned beneficiary records from raw enrollment data"
+    columns:
+      - name: beneficiary_id
+        description: "Unique beneficiary identifier"
+        tests:
+          - unique
+          - not_null
+      - name: program_name
+        description: "Outreach program name"
+        tests:
+          - not_null
+      - name: enrollment_date
+        description: "Date beneficiary enrolled in the program"
+        tests:
+          - not_null
+
+  - name: stg_followup_surveys
+    description: "Cleaned follow-up survey responses at weeks 4, 12 and 24"
+    columns:
+      - name: survey_id
+        description: "Unique survey identifier"
+        tests:
+          - unique
+          - not_null
+      - name: beneficiary_id
+        description: "Foreign key to stg_beneficiaries"
+        tests:
+          - not_null
+
+  - name: stg_sentiment
+    description: "Cleaned free-text feedback from beneficiaries"
+    columns:
+      - name: feedback_id
+        description: "Unique feedback identifier"
+        tests:
+          - unique
+          - not_null

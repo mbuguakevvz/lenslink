@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: mart_adherence_by_program
+    description: "Adherence rates per program at each survey week"
+    columns:
+      - name: program_name
+        tests:
+          - not_null
+      - name: adherence_rate_pct
+        description: "Percentage of beneficiaries still wearing glasses"
+        tests:
+          - not_null
+
+  - name: mart_dropout_analysis
+    description: "Dropout counts by program, age group, gender and reason"
+    columns:
+      - name: dropout_count
+        tests:
+          - not_null
+
+  - name: mart_beneficiary_summary
+    description: "One row per beneficiary with full adherence history"
+    columns:
+      - name: beneficiary_id
+        tests:
+          - unique
+          - not_null
