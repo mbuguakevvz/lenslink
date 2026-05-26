@@ -1,8 +1,11 @@
+# -*- coding: utf-8 -*-
+import sys
 import streamlit as st
 import duckdb
 import pandas as pd
 import plotly.express as px
 from pathlib import Path
+from collections import Counter
 
 st.set_page_config(
     page_title="LensLink Dashboard",
@@ -22,11 +25,13 @@ def load_db():
 
 con = load_db()
 
-    scorecard   = con.execute("SELECT * FROM mart.adherence_by_program").fetchdf()
-    dropout     = con.execute("SELECT * FROM mart.dropout_analysis").fetchdf()
+@st.cache_data
+def load_data():
+    scorecard = con.execute("SELECT * FROM mart.adherence_by_program").fetchdf()
+    dropout   = con.execute("SELECT * FROM mart.dropout_analysis").fetchdf()
     beneficiary = con.execute("SELECT * FROM mart.beneficiary_summary").fetchdf()
-    sentiment   = con.execute("SELECT * FROM mart.sentiment_scored").fetchdf()
-    retention   = con.execute("""
+    sentiment = con.execute("SELECT * FROM mart.sentiment_scored").fetchdf()
+    retention = con.execute("""
         SELECT
             b.program_name,
             f.weeks_since_enrollment,
@@ -48,7 +53,6 @@ con = load_db()
         GROUP BY b.age_group, f.weeks_since_enrollment
         ORDER BY b.age_group, f.weeks_since_enrollment
     """).fetchdf()
-    con.close()
     return scorecard, dropout, beneficiary, sentiment, retention, age_retention
 
 scorecard, dropout, beneficiary, sentiment, retention, age_retention = load_data()
@@ -63,7 +67,7 @@ programs = ["All Programs"] + sorted(scorecard["program_name"].unique().tolist()
 selected_program = st.sidebar.selectbox("Filter by Program", programs)
 st.sidebar.divider()
 st.sidebar.markdown("**Data last updated**")
-st.sidebar.caption("Phase 6 — Live DuckDB")
+st.sidebar.caption("Live DuckDB")
 
 # ── Filter helper ─────────────────────────────────────────
 def filter_program(df, col="program_name"):
@@ -81,19 +85,19 @@ st.divider()
 # ═══════════════════════════════════════════════════════════
 # KPI CARDS
 # ═══════════════════════════════════════════════════════════
-filtered_ben = filter_program(beneficiary)
+filtered_ben  = filter_program(beneficiary)
 filtered_sent = filter_program(sentiment)
 
-total_enrolled  = len(filtered_ben)
-avg_adherence   = round(filtered_ben["ever_wearing"].mean() * 100, 1)
-total_dropouts  = (filtered_ben["dropout_reason"] != "Active").sum()
-positive_pct    = round((filtered_sent["predicted_sentiment"] == "positive").mean() * 100, 1)
+total_enrolled = len(filtered_ben)
+avg_adherence  = round(filtered_ben["ever_wearing"].mean() * 100, 1)
+total_dropouts = (filtered_ben["dropout_reason"] != "Active").sum()
+positive_pct   = round((filtered_sent["predicted_sentiment"] == "positive").mean() * 100, 1)
 
 k1, k2, k3, k4 = st.columns(4)
-k1.metric("👥 Total Enrolled",    f"{total_enrolled:,}")
-k2.metric("✅ Avg Adherence",     f"{avg_adherence}%")
-k3.metric("⚠️ Total Dropouts",    f"{total_dropouts:,}")
-k4.metric("😊 Positive Sentiment",f"{positive_pct}%")
+k1.metric("Total Enrolled",     f"{total_enrolled:,}")
+k2.metric("Avg Adherence",      f"{avg_adherence}%")
+k3.metric("Total Dropouts",     f"{total_dropouts:,}")
+k4.metric("Positive Sentiment", f"{positive_pct}%")
 
 st.divider()
 
@@ -103,7 +107,7 @@ st.divider()
 col1, col2 = st.columns([3, 2])
 
 with col1:
-    st.subheader("📈 Retention Curve by Program")
+    st.subheader("Retention Curve by Program")
     ret_data = filter_program(retention) if selected_program != "All Programs" else retention
     fig_ret = px.line(
         ret_data,
@@ -122,7 +126,7 @@ with col1:
     st.plotly_chart(fig_ret, use_container_width=True)
 
 with col2:
-    st.subheader("⚠️ Dropout Reasons")
+    st.subheader("Dropout Reasons")
     drop_data = filter_program(dropout)
     drop_agg  = drop_data.groupby("dropout_reason")["dropout_count"].sum().reset_index()
     drop_agg  = drop_agg[drop_agg["dropout_reason"] != "N/A"].sort_values("dropout_count")
@@ -144,7 +148,7 @@ with col2:
 col3, col4 = st.columns(2)
 
 with col3:
-    st.subheader("👶👴 Retention by Age Group")
+    st.subheader("Retention by Age Group")
     fig_age = px.line(
         age_retention,
         x="weeks_since_enrollment",
@@ -162,7 +166,7 @@ with col3:
     st.plotly_chart(fig_age, use_container_width=True)
 
 with col4:
-    st.subheader("💬 Sentiment Distribution")
+    st.subheader("Sentiment Distribution")
     sent_agg = filtered_sent.groupby("predicted_sentiment").size().reset_index(name="count")
     fig_sent = px.pie(
         sent_agg,
@@ -183,7 +187,7 @@ with col4:
 # ROW 3 — Program Health Scorecard
 # ═══════════════════════════════════════════════════════════
 st.divider()
-st.subheader("🏥 Program Health Scorecard")
+st.subheader("Program Health Scorecard")
 
 health = scorecard.groupby(["program_name", "county"]).agg(
     avg_adherence=("adherence_rate_pct", "mean"),
@@ -191,7 +195,7 @@ health = scorecard.groupby(["program_name", "county"]).agg(
 ).reset_index()
 health["avg_adherence"] = health["avg_adherence"].round(1)
 health["status"] = health["avg_adherence"].apply(
-    lambda x: "🟢 Healthy" if x >= 80 else ("🟡 At Risk" if x >= 60 else "🔴 Critical")
+    lambda x: "Healthy" if x >= 80 else ("At Risk" if x >= 60 else "Critical")
 )
 
 st.dataframe(
@@ -212,8 +216,7 @@ st.dataframe(
 col5, col6 = st.columns([2, 3])
 
 with col5:
-    st.subheader("🏷️ Feedback Themes")
-    from collections import Counter
+    st.subheader("Feedback Themes")
     all_themes = [
         t.strip()
         for themes in filtered_sent["themes"]
@@ -227,7 +230,8 @@ with col5:
 
     fig_themes = px.bar(
         theme_df,
-        x="Count", y="Theme",
+        x="Count",
+        y="Theme",
         orientation="h",
         color="Count",
         color_continuous_scale="Blues"
@@ -236,7 +240,7 @@ with col5:
     st.plotly_chart(fig_themes, use_container_width=True)
 
 with col6:
-    st.subheader("📝 Beneficiary Feedback")
+    st.subheader("Beneficiary Feedback")
     sentiment_filter = st.selectbox(
         "Filter by sentiment",
         ["All", "positive", "neutral", "negative"]
@@ -261,4 +265,4 @@ with col6:
     )
 
 st.divider()
-st.caption("LensLink © 2025 | Built by Kevin Mbugua | github.com/mbuguakevvz")
+st.caption("LensLink 2025 | Built by Kevin Mbugua | github.com/mbuguakevvz")

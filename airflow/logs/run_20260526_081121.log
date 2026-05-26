@@ -1,0 +1,170 @@
+[2026-05-26 08:11:21] [INFO] Pipeline started - Run ID: 20260526_081121
+[2026-05-26 08:11:21] [INFO] Starting [generate_synthetic_data] - Generate fresh synthetic beneficiary & survey data
+[2026-05-26 08:11:23] [INFO]   [OK] Beneficiaries : 500 rows
+[2026-05-26 08:11:23] [INFO]   [OK] Follow-up surveys: 848 rows
+[2026-05-26 08:11:23] [INFO]   [OK] Sentiment feedback: 500 rows
+[2026-05-26 08:11:23] [INFO]   Saved to data/raw/
+[2026-05-26 08:11:23] [INFO] SUCCESS [generate_synthetic_data] in 2.5s
+[2026-05-26 08:11:23] [INFO] Starting [ingest_to_duckdb] - Ingest CSV files into DuckDB raw schema
+[2026-05-26 08:11:25] [INFO]   Connected to DuckDB -> data/lenslink.duckdb
+[2026-05-26 08:11:25] [INFO]   
+[2026-05-26 08:11:25] [INFO]   Ingesting raw tables...
+[2026-05-26 08:11:25] [INFO]     [OK] raw.beneficiaries             -> 500 rows loaded
+[2026-05-26 08:11:25] [INFO]     [OK] raw.followup_surveys          -> 848 rows loaded
+[2026-05-26 08:11:25] [INFO]     [OK] raw.sentiment_feedback        -> 500 rows loaded
+[2026-05-26 08:11:25] [INFO]   
+[2026-05-26 08:11:25] [INFO]   Ingestion log entry recorded
+[2026-05-26 08:11:25] [INFO]   
+[2026-05-26 08:11:25] [INFO]   Schema summary:
+[2026-05-26 08:11:25] [INFO]   schema_name         table_name
+[2026-05-26 08:11:25] [INFO]           raw      beneficiaries
+[2026-05-26 08:11:25] [INFO]           raw   followup_surveys
+[2026-05-26 08:11:25] [INFO]           raw      ingestion_log
+[2026-05-26 08:11:25] [INFO]           raw sentiment_feedback
+[2026-05-26 08:11:25] [INFO]   
+[2026-05-26 08:11:25] [INFO]   Ingestion complete. Database saved to data/lenslink.duckdb
+[2026-05-26 08:11:25] [INFO] SUCCESS [ingest_to_duckdb] in 1.73s
+[2026-05-26 08:11:25] [INFO] Starting [run_transformations] - Build staging and mart models in DuckDB
+[2026-05-26 08:11:27] [INFO]   Connected to DuckDB
+[2026-05-26 08:11:27] [INFO]   
+[2026-05-26 08:11:27] [INFO]   [OK] staging.stg_beneficiaries
+[2026-05-26 08:11:27] [INFO]   [OK] staging.stg_followup_surveys
+[2026-05-26 08:11:27] [INFO]   [OK] staging.stg_sentiment
+[2026-05-26 08:11:27] [INFO]   
+[2026-05-26 08:11:27] [INFO]   [OK] mart.adherence_by_program
+[2026-05-26 08:11:27] [INFO]   [OK] mart.dropout_analysis
+[2026-05-26 08:11:27] [INFO]   [OK] mart.beneficiary_summary
+[2026-05-26 08:11:27] [INFO]   [OK] mart.sentiment_summary
+[2026-05-26 08:11:27] [INFO]   
+[2026-05-26 08:11:27] [INFO]   Sample -- Adherence by Program:
+[2026-05-26 08:11:27] [INFO]           program_name  weeks_since_enrollment  total_surveyed  still_wearing  adherence_rate_pct
+[2026-05-26 08:11:27] [INFO]      Kisumu Sight Camp                       4             114           78.0               68.42
+[2026-05-26 08:11:27] [INFO]      Kisumu Sight Camp                      12              52           38.0               73.08
+[2026-05-26 08:11:27] [INFO]      Kisumu Sight Camp                      24              13           13.0              100.00
+[2026-05-26 08:11:27] [INFO]          Meru Outreach                       4             125          105.0               84.00
+[2026-05-26 08:11:27] [INFO]          Meru Outreach                      12              74           61.0               82.43
+[2026-05-26 08:11:27] [INFO]          Meru Outreach                      24              29           20.0               68.97
+[2026-05-26 08:11:27] [INFO]   Nairobi Vision Drive                       4             132          102.0               77.27
+[2026-05-26 08:11:27] [INFO]   Nairobi Vision Drive                      12              69           51.0               73.91
+[2026-05-26 08:11:27] [INFO]   
+[2026-05-26 08:11:27] [INFO]   Sample -- Top Dropout Reasons:
+[2026-05-26 08:11:27] [INFO]     dropout_reason  total
+[2026-05-26 08:11:27] [INFO]            Unknown   42.0
+[2026-05-26 08:11:27] [INFO]         Discomfort   35.0
+[2026-05-26 08:11:27] [INFO]      Social stigma   32.0
+[2026-05-26 08:11:27] [INFO]   No longer needed   31.0
+[2026-05-26 08:11:27] [INFO]      Broke glasses   31.0
+[2026-05-26 08:11:27] [INFO]       Lost glasses   27.0
+[2026-05-26 08:11:27] [INFO]   
+[2026-05-26 08:11:27] [INFO]   Transformations complete.
+[2026-05-26 08:11:27] [INFO] SUCCESS [run_transformations] in 1.75s
+[2026-05-26 08:11:27] [INFO] Starting [cohort_analysis] - Compute retention curves and dropout profiles
+[2026-05-26 08:11:29] [INFO]   Connected to DuckDB
+[2026-05-26 08:11:29] [INFO]   
+[2026-05-26 08:11:29] [INFO]   Overall Retention Curve:
+[2026-05-26 08:11:29] [INFO]    weeks_since_enrollment  cohort_size  retained  retention_pct
+[2026-05-26 08:11:29] [INFO]                         4          500     385.0          77.00
+[2026-05-26 08:11:29] [INFO]                        12          257     195.0          75.88
+[2026-05-26 08:11:29] [INFO]                        24           91      70.0          76.92
+[2026-05-26 08:11:29] [INFO]   
+[2026-05-26 08:11:29] [INFO]   Retention by Program:
+[2026-05-26 08:11:29] [INFO]           program_name  weeks_since_enrollment  cohort_size  retained  retention_pct
+[2026-05-26 08:11:29] [INFO]      Kisumu Sight Camp                       4          114      78.0          68.42
+[2026-05-26 08:11:29] [INFO]      Kisumu Sight Camp                      12           52      38.0          73.08
+[2026-05-26 08:11:29] [INFO]      Kisumu Sight Camp                      24           13      13.0         100.00
+[2026-05-26 08:11:29] [INFO]          Meru Outreach                       4          125     105.0          84.00
+[2026-05-26 08:11:29] [INFO]          Meru Outreach                      12           74      61.0          82.43
+[2026-05-26 08:11:29] [INFO]          Meru Outreach                      24           29      20.0          68.97
+[2026-05-26 08:11:29] [INFO]   Nairobi Vision Drive                       4          132     102.0          77.27
+[2026-05-26 08:11:29] [INFO]   Nairobi Vision Drive                      12           69      51.0          73.91
+[2026-05-26 08:11:29] [INFO]   Nairobi Vision Drive                      24           27      22.0          81.48
+[2026-05-26 08:11:29] [INFO]         Nakuru EyeCare                       4          129     100.0          77.52
+[2026-05-26 08:11:29] [INFO]         Nakuru EyeCare                      12           62      45.0          72.58
+[2026-05-26 08:11:29] [INFO]         Nakuru EyeCare                      24           22      15.0          68.18
+[2026-05-26 08:11:29] [INFO]   
+[2026-05-26 08:11:29] [INFO]   Retention by Age Group:
+[2026-05-26 08:11:29] [INFO]   age_group  weeks_since_enrollment  cohort_size  retained  retention_pct
+[2026-05-26 08:11:29] [INFO]       13-17                       4           89      62.0          69.66
+[2026-05-26 08:11:29] [INFO]       13-17                      12           38      27.0          71.05
+[2026-05-26 08:11:29] [INFO]       13-17                      24           12      10.0          83.33
+[2026-05-26 08:11:29] [INFO]       18-35                       4          105      84.0          80.00
+[2026-05-26 08:11:29] [INFO]       18-35                      12           57      42.0          73.68
+[2026-05-26 08:11:29] [INFO]       18-35                      24           21      16.0          76.19
+[2026-05-26 08:11:29] [INFO]       36-60                       4          110      86.0          78.18
+[2026-05-26 08:11:29] [INFO]       36-60                      12           58      47.0          81.03
+[2026-05-26 08:11:29] [INFO]       36-60                      24           22      18.0          81.82
+[2026-05-26 08:11:29] [INFO]        5-12                       4           99      76.0          76.77
+[2026-05-26 08:11:29] [INFO]        5-12                      12           51      37.0          72.55
+[2026-05-26 08:11:29] [INFO]        5-12                      24           18      14.0          77.78
+[2026-05-26 08:11:29] [INFO]         60+                       4           97      77.0          79.38
+[2026-05-26 08:11:29] [INFO]         60+                      12           53      42.0          79.25
+[2026-05-26 08:11:29] [INFO]         60+                      24           18      12.0          66.67
+[2026-05-26 08:11:29] [INFO]   
+[2026-05-26 08:11:29] [INFO]   Top Dropout Risk Profiles:
+[2026-05-26 08:11:29] [INFO]           program_name age_group gender glasses_type   dropout_reason  dropout_week  cases
+[2026-05-26 08:11:29] [INFO]      Kisumu Sight Camp     13-17   Male     Children No longer needed             4      2
+[2026-05-26 08:11:29] [INFO]   Nairobi Vision Drive     13-17 Female      Bifocal    Social stigma             4      2
+[2026-05-26 08:11:29] [INFO]         Nakuru EyeCare     13-17   Male      Bifocal          Unknown             4      2
+[2026-05-26 08:11:29] [INFO]   Nairobi Vision Drive     18-35 Female      Reading     Lost glasses             4      2
+[2026-05-26 08:11:29] [INFO]         Nakuru EyeCare     36-60   Male      Reading No longer needed             4      2
+[2026-05-26 08:11:29] [INFO]          Meru Outreach     13-17 Female      Reading    Social stigma             4      2
+[2026-05-26 08:11:29] [INFO]      Kisumu Sight Camp     36-60 Female      Bifocal     Lost glasses             4      2
+[2026-05-26 08:11:29] [INFO]         Nakuru EyeCare       60+   Male     Distance No longer needed             4      2
+[2026-05-26 08:11:29] [INFO]      Kisumu Sight Camp     18-35 Female      Bifocal     Lost glasses            12      2
+[2026-05-26 08:11:29] [INFO]         Nakuru EyeCare      5-12   Male      Bifocal       Discomfort            12      2
+[2026-05-26 08:11:29] [INFO]   
+[2026-05-26 08:11:29] [INFO]   Program Health Scorecard:
+[2026-05-26 08:11:29] [INFO]           program_name  county  total_enrolled  total_surveyed  survey_coverage_pct  avg_adherence_pct  total_dropouts program_status
+[2026-05-26 08:11:29] [INFO]          Meru Outreach    Meru             125             125                100.0              81.58            42.0        Healthy
+[2026-05-26 08:11:29] [INFO]   Nairobi Vision Drive Nairobi             132             132                100.0              76.75            53.0        At Risk
+[2026-05-26 08:11:29] [INFO]         Nakuru EyeCare  Nakuru             129             129                100.0              75.12            53.0        At Risk
+[2026-05-26 08:11:29] [INFO]      Kisumu Sight Camp  Kisumu             114             114                100.0              72.07            50.0        At Risk
+[2026-05-26 08:11:29] [INFO]   
+[2026-05-26 08:11:29] [INFO]   [OK] All cohort analysis files saved to data/processed/
+[2026-05-26 08:11:29] [INFO]   Phase 4 complete.
+[2026-05-26 08:11:29] [INFO] SUCCESS [cohort_analysis] in 1.88s
+[2026-05-26 08:11:29] [INFO] Starting [sentiment_pipeline] - Run NLP sentiment scoring on feedback data
+[2026-05-26 08:11:32] [INFO]   Connected to DuckDB
+[2026-05-26 08:11:32] [INFO]   
+[2026-05-26 08:11:32] [INFO]   Loaded 500 feedback records
+[2026-05-26 08:11:32] [INFO]   
+[2026-05-26 08:11:32] [INFO]   Sentiment Accuracy vs ground truth: 78.8%
+[2026-05-26 08:11:32] [INFO]   
+[2026-05-26 08:11:32] [INFO]   Prediction breakdown:
+[2026-05-26 08:11:32] [INFO]   true_sentiment predicted_sentiment  count
+[2026-05-26 08:11:32] [INFO]         negative            negative     47
+[2026-05-26 08:11:32] [INFO]         negative             neutral     63
+[2026-05-26 08:11:32] [INFO]         negative            positive     21
+[2026-05-26 08:11:32] [INFO]          neutral             neutral     82
+[2026-05-26 08:11:32] [INFO]          neutral            positive     22
+[2026-05-26 08:11:32] [INFO]         positive            positive    265
+[2026-05-26 08:11:32] [INFO]   
+[2026-05-26 08:11:32] [INFO]   Theme distribution:
+[2026-05-26 08:11:32] [INFO]     improvement     151
+[2026-05-26 08:11:32] [INFO]     gratitude       96
+[2026-05-26 08:11:32] [INFO]     comfort         50
+[2026-05-26 08:11:32] [INFO]     loss            35
+[2026-05-26 08:11:32] [INFO]     breakage        25
+[2026-05-26 08:11:32] [INFO]     stigma          21
+[2026-05-26 08:11:32] [INFO]   
+[2026-05-26 08:11:32] [INFO]   Sentiment by Program:
+[2026-05-26 08:11:32] [INFO]   predicted_sentiment   negative  neutral  positive  total  positive%  negative%
+[2026-05-26 08:11:32] [INFO]   program_name                                                                  
+[2026-05-26 08:11:32] [INFO]   Kisumu Sight Camp           12       39        63    114       55.3       10.5
+[2026-05-26 08:11:32] [INFO]   Meru Outreach                8       41        76    125       60.8        6.4
+[2026-05-26 08:11:32] [INFO]   Nairobi Vision Drive        13       32        87    132       65.9        9.8
+[2026-05-26 08:11:32] [INFO]   Nakuru EyeCare              14       33        82    129       63.6       10.9
+[2026-05-26 08:11:32] [INFO]   
+[2026-05-26 08:11:32] [INFO]   [OK] Scored sentiment saved -> data/processed/sentiment_scored.csv
+[2026-05-26 08:11:32] [INFO]   [OK] mart.sentiment_scored written to DuckDB
+[2026-05-26 08:11:32] [INFO]   
+[2026-05-26 08:11:32] [INFO]   Programs with high negative sentiment (>20%):
+[2026-05-26 08:11:32] [INFO]     [OK] All programs within acceptable range
+[2026-05-26 08:11:32] [INFO]   
+[2026-05-26 08:11:32] [INFO]   Phase 5 complete -- Sentiment pipeline done.
+[2026-05-26 08:11:32] [INFO] SUCCESS [sentiment_pipeline] in 2.84s
+[2026-05-26 08:11:32] [INFO] Starting [healthcheck] - Verify all mart tables exist in DuckDB
+[2026-05-26 08:11:33] [INFO]   All 8 expected tables confirmed in DuckDB
+[2026-05-26 08:11:33] [INFO] SUCCESS [healthcheck] in 1.41s
+[2026-05-26 08:11:33] [INFO] Run history saved -> airflow/run_history.json
+[2026-05-26 08:11:33] [INFO] Full log -> airflow/logs/run_20260526_081121.log

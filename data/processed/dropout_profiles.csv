@@ -1,4 +1,6 @@
 program_name,age_group,gender,glasses_type,dropout_reason,dropout_week,cases
+Kisumu Sight Camp,13-17,Male,Children,No longer needed,4,2
+Nairobi Vision Drive,13-17,Female,Bifocal,Social stigma,4,2
 Nakuru EyeCare,13-17,Male,Bifocal,Unknown,4,2
 Nairobi Vision Drive,18-35,Female,Reading,Lost glasses,4,2
 Nakuru EyeCare,36-60,Male,Reading,No longer needed,4,2
@@ -9,8 +11,46 @@ Kisumu Sight Camp,18-35,Female,Bifocal,Lost glasses,12,2
 Nakuru EyeCare,5-12,Male,Bifocal,Discomfort,12,2
 Kisumu Sight Camp,5-12,Male,Distance,No longer needed,4,2
 Kisumu Sight Camp,60+,Female,Reading,Broke glasses,4,2
-Kisumu Sight Camp,13-17,Male,Children,No longer needed,4,2
-Nairobi Vision Drive,13-17,Female,Bifocal,Social stigma,4,2
+Nairobi Vision Drive,36-60,Male,Children,Broke glasses,12,1
+Nakuru EyeCare,5-12,Female,Bifocal,Broke glasses,12,1
+Nairobi Vision Drive,18-35,Female,Distance,Broke glasses,12,1
+Nairobi Vision Drive,18-35,Male,Distance,Unknown,12,1
+Kisumu Sight Camp,13-17,Female,Distance,Discomfort,12,1
+Nairobi Vision Drive,5-12,Male,Reading,Lost glasses,12,1
+Kisumu Sight Camp,36-60,Male,Children,Broke glasses,4,1
+Kisumu Sight Camp,18-35,Male,Reading,Broke glasses,4,1
+Nakuru EyeCare,60+,Male,Children,No longer needed,24,1
+Nakuru EyeCare,13-17,Female,Distance,Lost glasses,12,1
+Nakuru EyeCare,60+,Female,Bifocal,Social stigma,4,1
+Nairobi Vision Drive,13-17,Female,Distance,Discomfort,24,1
+Kisumu Sight Camp,5-12,Male,Children,Discomfort,4,1
+Meru Outreach,36-60,Female,Bifocal,Lost glasses,4,1
+Nakuru EyeCare,18-35,Female,Bifocal,Social stigma,24,1
+Nairobi Vision Drive,13-17,Female,Distance,No longer needed,4,1
+Meru Outreach,18-35,Male,Distance,Discomfort,24,1
+Meru Outreach,60+,Male,Bifocal,Lost glasses,12,1
+Meru Outreach,18-35,Female,Children,Lost glasses,12,1
+Meru Outreach,5-12,Male,Distance,Social stigma,4,1
+Nakuru EyeCare,5-12,Male,Children,Lost glasses,4,1
+Meru Outreach,5-12,Female,Bifocal,Broke glasses,12,1
+Nairobi Vision Drive,5-12,Male,Children,Social stigma,4,1
+Nakuru EyeCare,5-12,Female,Bifocal,No longer needed,24,1
+Meru Outreach,5-12,Female,Distance,Social stigma,4,1
+Meru Outreach,18-35,Male,Distance,Social stigma,4,1
+Nairobi Vision Drive,5-12,Female,Children,Social stigma,4,1
+Meru Outreach,5-12,Male,Children,Social stigma,4,1
+Nakuru EyeCare,13-17,Male,Children,Unknown,12,1
+Nakuru EyeCare,5-12,Female,Children,Discomfort,4,1
+Kisumu Sight Camp,18-35,Male,Reading,Social stigma,4,1
+Meru Outreach,60+,Female,Reading,Lost glasses,12,1
+Nakuru EyeCare,5-12,Female,Distance,No longer needed,4,1
+Meru Outreach,13-17,Male,Distance,Social stigma,4,1
+Kisumu Sight Camp,13-17,Female,Children,Lost glasses,4,1
+Nakuru EyeCare,18-35,Male,Children,Unknown,12,1
+Nakuru EyeCare,60+,Female,Children,Discomfort,4,1
+Nakuru EyeCare,5-12,Male,Distance,Unknown,4,1
+Nakuru EyeCare,18-35,Male,Reading,Unknown,12,1
+Meru Outreach,13-17,Male,Reading,Lost glasses,4,1
 Nairobi Vision Drive,5-12,Female,Distance,Social stigma,12,1
 Kisumu Sight Camp,60+,Male,Reading,No longer needed,4,1
 Nakuru EyeCare,5-12,Male,Bifocal,Discomfort,4,1
@@ -145,43 +185,3 @@ Nakuru EyeCare,18-35,Female,Reading,Broke glasses,4,1
 Meru Outreach,60+,Male,Reading,No longer needed,4,1
 Kisumu Sight Camp,18-35,Male,Bifocal,No longer needed,4,1
 Meru Outreach,5-12,Male,Bifocal,Broke glasses,24,1
-Nairobi Vision Drive,36-60,Male,Children,Broke glasses,12,1
-Nakuru EyeCare,5-12,Female,Bifocal,Broke glasses,12,1
-Nairobi Vision Drive,18-35,Female,Distance,Broke glasses,12,1
-Nairobi Vision Drive,18-35,Male,Distance,Unknown,12,1
-Kisumu Sight Camp,13-17,Female,Distance,Discomfort,12,1
-Nairobi Vision Drive,5-12,Male,Reading,Lost glasses,12,1
-Kisumu Sight Camp,36-60,Male,Children,Broke glasses,4,1
-Kisumu Sight Camp,18-35,Male,Reading,Broke glasses,4,1
-Nakuru EyeCare,60+,Male,Children,No longer needed,24,1
-Nakuru EyeCare,13-17,Female,Distance,Lost glasses,12,1
-Nakuru EyeCare,60+,Female,Bifocal,Social stigma,4,1
-Nairobi Vision Drive,13-17,Female,Distance,Discomfort,24,1
-Kisumu Sight Camp,5-12,Male,Children,Discomfort,4,1
-Meru Outreach,36-60,Female,Bifocal,Lost glasses,4,1
-Nakuru EyeCare,18-35,Female,Bifocal,Social stigma,24,1
-Nairobi Vision Drive,13-17,Female,Distance,No longer needed,4,1
-Meru Outreach,18-35,Male,Distance,Discomfort,24,1
-Meru Outreach,60+,Male,Bifocal,Lost glasses,12,1
-Meru Outreach,18-35,Female,Children,Lost glasses,12,1
-Meru Outreach,5-12,Male,Distance,Social stigma,4,1
-Nakuru EyeCare,5-12,Male,Children,Lost glasses,4,1
-Meru Outreach,5-12,Female,Bifocal,Broke glasses,12,1
-Nairobi Vision Drive,5-12,Male,Children,Social stigma,4,1
-Nakuru EyeCare,5-12,Female,Bifocal,No longer needed,24,1
-Meru Outreach,5-12,Female,Distance,Social stigma,4,1
-Meru Outreach,18-35,Male,Distance,Social stigma,4,1
-Nairobi Vision Drive,5-12,Female,Children,Social stigma,4,1
-Meru Outreach,5-12,Male,Children,Social stigma,4,1
-Nakuru EyeCare,13-17,Male,Children,Unknown,12,1
-Nakuru EyeCare,5-12,Female,Children,Discomfort,4,1
-Kisumu Sight Camp,18-35,Male,Reading,Social stigma,4,1
-Meru Outreach,60+,Female,Reading,Lost glasses,12,1
-Nakuru EyeCare,5-12,Female,Distance,No longer needed,4,1
-Meru Outreach,13-17,Male,Distance,Social stigma,4,1
-Kisumu Sight Camp,13-17,Female,Children,Lost glasses,4,1
-Nakuru EyeCare,18-35,Male,Children,Unknown,12,1
-Nakuru EyeCare,60+,Female,Children,Discomfort,4,1
-Nakuru EyeCare,5-12,Male,Distance,Unknown,4,1
-Nakuru EyeCare,18-35,Male,Reading,Unknown,12,1
-Meru Outreach,13-17,Male,Reading,Lost glasses,4,1

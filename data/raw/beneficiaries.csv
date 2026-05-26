@@ -1,501 +1,501 @@
 beneficiary_id,name,age_group,gender,county,program_name,glasses_type,enrollment_date
-BEN0001,Theresa Mills,5-12,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0002,Holly Reed,13-17,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0003,Jennifer Phillips,5-12,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0004,Joseph Short,13-17,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0005,Tammy Harris,13-17,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0006,Jerry Bradford,13-17,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0007,Jason Bishop,13-17,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0008,Aaron Hawkins,5-12,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0009,Kenneth Bell,18-35,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0010,Tyler James,60+,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0011,Andrew Jones,60+,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0012,Mr. Joshua Park,5-12,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0013,Timothy Carlson,5-12,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0014,Troy Adams,18-35,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0015,Daniel Dawson II,18-35,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0016,Craig Williams,5-12,Male,Meru,Meru Outreach,Distance,2026-05-24
-BEN0017,James Kim,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0018,Susan Rivas,18-35,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0019,Mark Mays,18-35,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0020,Jessica Butler,13-17,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0021,Lauren Smith,36-60,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0022,Dean Harrison,13-17,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0023,Jennifer Wood,60+,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0024,Maurice Harrison,13-17,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0025,Shaun Mcdaniel,5-12,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0026,Dustin Hines,60+,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0027,Jennifer Glass,60+,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0028,Marvin Pugh,5-12,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0029,Maria French,18-35,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0030,Daniel Carter,5-12,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0031,Erin Ballard,18-35,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0032,Paul Perez,13-17,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0033,Monica Johnson,5-12,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0034,Justin Cisneros,13-17,Male,Meru,Meru Outreach,Distance,2026-05-24
-BEN0035,Benjamin Reid,5-12,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0036,Gregory Sanford,13-17,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0037,Erin Stephens,60+,Female,Meru,Meru Outreach,Distance,2026-05-24
-BEN0038,Roger Williams,18-35,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0039,Lisa Avila,60+,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0040,Sherri Tran,13-17,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0041,Dustin Reid,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0042,Paul Richards,5-12,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0043,James Charles,5-12,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0044,Jason Kelly,18-35,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0045,Daniel May,60+,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0046,Cynthia Evans,36-60,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0047,Timothy Fernandez,36-60,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0048,Tonya Cooper,36-60,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0049,Mrs. Rhonda Combs,36-60,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0050,Jeremy Anderson,13-17,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0051,Elizabeth Chapman,36-60,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0052,Brian Gross,13-17,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0053,Brandon Patterson,5-12,Male,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0054,Amy Gallegos,13-17,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0055,Morgan King,13-17,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0056,Jessica Miller,36-60,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0057,Richard Davenport,36-60,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0058,Nancy Jones,13-17,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0059,Robin Douglas,5-12,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0060,Misty Campbell,5-12,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0061,Edward Wright,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0062,Rebecca Howell,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0063,April Hamilton,5-12,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0064,Samantha Lee,36-60,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0065,Jason Valenzuela,18-35,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0066,Theodore Wright,13-17,Female,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0067,Christopher Yang,5-12,Male,Meru,Meru Outreach,Children,2026-05-24
-BEN0068,James Bell,5-12,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0069,Darrell Long,18-35,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0070,Joe Johnson,18-35,Male,Meru,Meru Outreach,Children,2026-05-24
-BEN0071,Steven Simmons,60+,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0072,Katherine Logan,13-17,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0073,Amy Carlson,60+,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0074,Lawrence Lee,60+,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0075,Matthew Webb,18-35,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0076,Laura Willis,5-12,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0077,Paul Ross,5-12,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0078,Brittney Craig,13-17,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0079,Aaron Ford,5-12,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0080,Lisa Wright,18-35,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0081,Richard Byrd,5-12,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0082,Kylie Wells,18-35,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0083,Kyle Taylor,18-35,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0084,Jennifer Frazier,13-17,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0085,Joseph Moreno,13-17,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0086,Peter Murphy,18-35,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0087,James Leon,5-12,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0088,Jessica Monroe,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0089,William Garza,13-17,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0090,Angela Todd,18-35,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0091,Kenneth Hill,18-35,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0092,Arthur Lynch,5-12,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0093,Kathleen Moore,5-12,Male,Meru,Meru Outreach,Children,2026-05-24
-BEN0094,Scott Farmer,18-35,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0095,Rhonda Stout,60+,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0096,Robyn Miller,36-60,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0097,Elizabeth Rich,36-60,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0098,Patricia Johnson,5-12,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0099,Melissa Keller,18-35,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0100,Elizabeth Mccoy,13-17,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0101,Carla Fuentes,60+,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0102,Tiffany Lewis,18-35,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0103,Juan Mills,60+,Female,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0104,Matthew Davis,36-60,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0105,Marcus Romero,5-12,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0106,Peter Rivas,13-17,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0107,Christopher Brown,13-17,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0108,Rhonda Lewis,36-60,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0109,Kenneth Brown,60+,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0110,Richard Newman,36-60,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0111,Brandon Miller,5-12,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0112,Jamie Rowland,60+,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0113,Samuel Anderson,5-12,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0114,Christopher Gilmore,60+,Female,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0115,Brenda Hill,60+,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0116,Peter Myers,36-60,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0117,Gregory Murray,60+,Female,Meru,Meru Outreach,Distance,2026-05-24
-BEN0118,Scott Lucero,36-60,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0119,Ryan Garcia,18-35,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0120,Joshua Avery,13-17,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0121,Cynthia Rodriguez,13-17,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0122,Edward Avila,36-60,Female,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0123,Matthew Briggs,5-12,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0124,Ashley Silva,60+,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0125,Charles Soto,5-12,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0126,Donna Hodges,36-60,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0127,Angela Allen,18-35,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0128,Jason Taylor,36-60,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0129,Annette Lawson,36-60,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0130,John Farmer PhD,60+,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0131,Mark Stanley,13-17,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0132,Margaret Peterson,18-35,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0133,Tina Rodriguez,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0134,Travis Sanders,18-35,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0135,Nicholas Giles,36-60,Male,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0136,Jade Chavez,13-17,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0137,Claudia Smith,13-17,Male,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0138,Anthony Mayer,13-17,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0139,Sean Martinez,60+,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0140,Stephen Jennings,18-35,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0141,Pam Garcia,18-35,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0142,Olivia Wilkerson,60+,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0143,Katherine Contreras,5-12,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0144,Daniel Gutierrez,60+,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0145,Leah Craig,60+,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0146,Emily Medina,60+,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0147,Justin Fuller,36-60,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0148,Jimmy Richards,36-60,Male,Meru,Meru Outreach,Children,2026-05-24
-BEN0149,Cathy Dudley,60+,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0150,Nathan Garrison,36-60,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0151,Michael Rodriguez,5-12,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0152,Nicole Mora,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0153,Katelyn Keller,36-60,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0154,Bryan Hanson,13-17,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0155,Maria Hood,18-35,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0156,Rebecca Washington,5-12,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0157,Paul Howell,60+,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0158,Gregg Pace,36-60,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0159,Melissa Moore,13-17,Female,Meru,Meru Outreach,Distance,2026-05-24
-BEN0160,Alexis Garcia,60+,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0161,Matthew Diaz,36-60,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0162,Sandra Ortega,18-35,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0163,Lynn Davidson,5-12,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0164,Erin Evans,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0165,Mrs. Sara Thompson,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0166,David Peterson,13-17,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0167,Dawn Hawkins,13-17,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0168,Scott Ortiz,18-35,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0169,Angel Bailey,13-17,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0170,Mrs. Victoria Gray PhD,60+,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0171,Ronald Cobb,36-60,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0172,Larry Dean,18-35,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0173,Jessica Watson,36-60,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0174,Jennifer Barajas,13-17,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0175,Alejandro Richardson,13-17,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0176,Scott Frost,60+,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0177,Jonathan Rogers,18-35,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0178,Anthony Shepherd,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0179,John Long,18-35,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0180,Nathan Arias,13-17,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0181,Robert Knox,36-60,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0182,Jennifer Flores,5-12,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0183,Brenda Morales,36-60,Male,Meru,Meru Outreach,Distance,2026-05-24
-BEN0184,Ronald Hinton,60+,Male,Meru,Meru Outreach,Children,2026-05-24
-BEN0185,Donald Reyes,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0186,Rachael Burch,13-17,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0187,Thomas Lynch,18-35,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0188,Debbie Mccoy,36-60,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0189,Kathryn Myers,60+,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0190,Frederick Brown,60+,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0191,Philip Gay,60+,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0192,Joshua Cox,13-17,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0193,Donald Smith,13-17,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0194,Linda Mcclure,13-17,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0195,Michael Moreno,36-60,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0196,Bethany Colon,18-35,Male,Meru,Meru Outreach,Distance,2026-05-24
-BEN0197,Michael Rocha,36-60,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0198,Amanda White,60+,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0199,Karen Moore,18-35,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0200,Jesse Haynes,36-60,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0201,Matthew Osborne,5-12,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0202,John Johnson,36-60,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0203,Tyler Simmons,60+,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0204,Christopher Jones,36-60,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0205,David Foster,13-17,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0206,Richard Hanna,5-12,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0207,Brittany Curtis,5-12,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0208,Mark Williams,60+,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0209,Anita Manning,36-60,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0210,Tricia Hubbard,36-60,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0211,Melissa Blevins,18-35,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0212,Russell Lee,5-12,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0213,Jackson Miller,13-17,Female,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0214,Jennifer Schmidt,18-35,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0215,Angela Bryant,13-17,Male,Meru,Meru Outreach,Children,2026-05-24
-BEN0216,Kimberly Wright,36-60,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0217,Alyssa Jackson,36-60,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0218,Lisa Harris DVM,5-12,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0219,Taylor Ryan,36-60,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0220,Amanda Moreno,13-17,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0221,Jeffrey Vargas,36-60,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0222,Jamie Webb,5-12,Female,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0223,Daniel Ortiz,36-60,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0224,Thomas Gutierrez,18-35,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0225,Tammy Weiss,5-12,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0226,Rebecca Baker,18-35,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0227,Haley Lewis,5-12,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0228,Anne Williams,36-60,Male,Meru,Meru Outreach,Distance,2026-05-24
-BEN0229,Jacob Adams,60+,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0230,Tara Wilkinson,5-12,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0231,Melanie Bray,60+,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0232,Paul Fuentes,18-35,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0233,Jane Vincent,36-60,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0234,Sean Perez,36-60,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0235,David Harris,18-35,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0236,Paul Mcgrath,36-60,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0237,Darrell Stuart,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0238,Erin Jackson,5-12,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0239,Stacy Smith,60+,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0240,Katelyn Perkins,13-17,Female,Meru,Meru Outreach,Distance,2026-05-24
-BEN0241,Wayne Morrison,60+,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0242,Martha Gonzales DVM,5-12,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0243,Craig Hall,60+,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0244,Johnny Morris,18-35,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0245,Holly Hanson,13-17,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0246,Jacob Johnson,13-17,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0247,David Stewart,18-35,Male,Meru,Meru Outreach,Children,2026-05-24
-BEN0248,Jamie Cunningham,13-17,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0249,Kathy Watson,5-12,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0250,Tracy Mejia,60+,Male,Meru,Meru Outreach,Children,2026-05-24
-BEN0251,Anthony Kim,18-35,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0252,Amy Hubbard,13-17,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0253,Joseph Horne,60+,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0254,Jill Huang,18-35,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0255,Tara Richardson,5-12,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0256,William Hoover,5-12,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0257,Michael Hart,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0258,Pamela Knox,60+,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0259,Steven Hampton,36-60,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0260,Cindy Porter,18-35,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0261,Jason Lewis,13-17,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0262,Anthony Armstrong,60+,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0263,Shelia Bell,18-35,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0264,Jennifer Griffin,5-12,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0265,Barbara Atkins,18-35,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0266,Rebecca Brown,5-12,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0267,Kimberly Armstrong,18-35,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0268,Laura Brown,13-17,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0269,Evelyn Cooper,5-12,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0270,Kristin Adams,18-35,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0271,Margaret Benitez,13-17,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0272,Timothy Green,36-60,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0273,Joseph Brennan,36-60,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0274,Amber Davis,60+,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0275,Laura Medina,36-60,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0276,Tommy Turner,36-60,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0277,Robert Klein,36-60,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0278,Vanessa Gray,60+,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0279,Edwin Little,18-35,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0280,Ray Aguilar,36-60,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0281,Christopher Reid,60+,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0282,Jeremy Davis,13-17,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0283,Mr. Jeremiah Ross,36-60,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0284,Kimberly Holmes,36-60,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0285,Tyler Scott,13-17,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0286,Kristina Manning,5-12,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0287,Megan Wong,18-35,Male,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0288,Donald Hall,5-12,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0289,Drew Smith,5-12,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0290,Michelle Davis,5-12,Male,Meru,Meru Outreach,Distance,2026-05-24
-BEN0291,Rhonda Kramer,13-17,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0292,Crystal Anderson,5-12,Female,Meru,Meru Outreach,Distance,2026-05-24
-BEN0293,Linda Huber,60+,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0294,Elizabeth Lewis,13-17,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0295,Melinda Gillespie,18-35,Male,Meru,Meru Outreach,Distance,2026-05-24
-BEN0296,James Lowe,60+,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0297,Sarah King,5-12,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0298,Melissa Chavez,36-60,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0299,Hannah Ruiz,18-35,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0300,Jacob Bass,5-12,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0301,Gary Rodriguez,5-12,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0302,Angela Henry,36-60,Female,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0303,Robert Brown,13-17,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0304,Daniel Burnett,5-12,Female,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0305,Robert Abbott,5-12,Male,Meru,Meru Outreach,Children,2026-05-24
-BEN0306,Ralph Johnson,5-12,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0307,Michelle Walker,13-17,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0308,Sophia Peterson,5-12,Male,Meru,Meru Outreach,Children,2026-05-24
-BEN0309,Aaron Johnson,13-17,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0310,Shelly Peterson,60+,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0311,Dennis Cruz,5-12,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0312,Jonathan Price,5-12,Female,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0313,Yolanda Bishop,36-60,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0314,Dr. Russell Meyer,5-12,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0315,Michael Doyle,18-35,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0316,David Perez,13-17,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0317,Jessica Carpenter,36-60,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0318,Whitney Smith,18-35,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0319,Brian May,60+,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0320,Sheena Parker,13-17,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0321,Jane Meadows,18-35,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0322,Christine Wiley,5-12,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0323,Collin Meyer,60+,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0324,Paul Tyler,13-17,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0325,Phyllis Williams,36-60,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0326,Katelyn Valentine,18-35,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0327,John Santos,36-60,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0328,Cody Trujillo,18-35,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0329,Jessica Murillo,36-60,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0330,Joshua Collins,18-35,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0331,Raven Payne,36-60,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0332,Breanna Moran,60+,Male,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0333,James Guzman,36-60,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0334,Wesley Adams,18-35,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0335,Jordan Morris,18-35,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0336,David Shelton,18-35,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0337,Aaron Schroeder,18-35,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0338,James Floyd,60+,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0339,Jessica Hernandez,36-60,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0340,Samantha Davis,60+,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0341,Mary Holder,60+,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0342,Monica Willis,5-12,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0343,Cory Lee,13-17,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0344,Jasmine Prince,13-17,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0345,Ms. Amy Coleman,18-35,Male,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0346,Steven Walker,60+,Male,Meru,Meru Outreach,Children,2026-05-24
-BEN0347,Dave Fitzpatrick,13-17,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0348,Jose Miller,5-12,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0349,Kelly Walsh,36-60,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0350,Justin Peterson,60+,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0351,Jeffrey Roberts,13-17,Female,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0352,Zachary Peterson,18-35,Female,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0353,Sarah Moreno,13-17,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0354,Sharon Simon,36-60,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0355,Stacey Gonzalez,18-35,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0356,Shelly Pierce,36-60,Male,Meru,Meru Outreach,Children,2026-05-24
-BEN0357,Debra Jones,13-17,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0358,Robert Potter,36-60,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0359,Melissa Barton,13-17,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0360,James Moreno,13-17,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0361,Christopher Spencer,18-35,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0362,Matthew Lucero,18-35,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0363,Richard Hernandez,36-60,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0364,William Barnes,18-35,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0365,Stephanie Taylor,5-12,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0366,Paula Freeman,5-12,Male,Meru,Meru Outreach,Distance,2026-05-24
-BEN0367,Kathryn Edwards,60+,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0368,Jill Bush,36-60,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0369,Paula Roman,18-35,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0370,Wayne Lee,13-17,Female,Meru,Meru Outreach,Distance,2026-05-24
-BEN0371,Heather Garcia,60+,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0372,Jesse Cox,36-60,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0373,Jason Lee,18-35,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0374,Kathleen Ferguson,5-12,Female,Meru,Meru Outreach,Distance,2026-05-24
-BEN0375,Joshua Clark,60+,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0376,Kimberly Jackson,18-35,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0377,Dennis Wilson,36-60,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0378,James Johnson,36-60,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0379,Cody Williamson,5-12,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0380,Justin Sosa,18-35,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0381,William Owens,5-12,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0382,Michelle Castaneda,5-12,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0383,Regina Arias,18-35,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0384,Hayley Norris,36-60,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0385,Linda Hays,36-60,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0386,Cody Jennings,36-60,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0387,Cynthia Bright,60+,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0388,Maurice Maxwell,5-12,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0389,Tina Snyder,36-60,Female,Meru,Meru Outreach,Distance,2026-05-24
-BEN0390,Jonathan Everett,18-35,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0391,Nicole Ramirez,60+,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0392,Richard Barnes,5-12,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0393,Amy Price,5-12,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0394,Dana Caldwell,13-17,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0395,Rhonda James,18-35,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0396,Eric Williams,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0397,Carol Garcia,5-12,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0398,Nina White,18-35,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0399,Brenda Oneill,5-12,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0400,David Elliott,60+,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0401,Kristen Hart,36-60,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0402,Stacy Wolfe,13-17,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0403,Michael Miller,36-60,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0404,Amanda Thompson,18-35,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0405,Joshua Vega,18-35,Male,Meru,Meru Outreach,Distance,2026-05-24
-BEN0406,Andrea Ayers,60+,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0407,Courtney Savage,13-17,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0408,Jonathan Johnson,18-35,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0409,Kimberly Carpenter,60+,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0410,Kimberly Mitchell,36-60,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0411,Charles Walter,60+,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0412,Michael Whitehead,5-12,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0413,Kenneth Brooks,13-17,Male,Meru,Meru Outreach,Distance,2026-05-24
-BEN0414,Rhonda Barnett,60+,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0415,Sherry Scott,18-35,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0416,David Gonzalez,13-17,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0417,Charles Mclaughlin,18-35,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0418,Jacob Jones,18-35,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0419,Charles Potter,13-17,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0420,Katherine Rowe,5-12,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0421,Tyrone Morris DVM,60+,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0422,Christopher Davis,60+,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0423,Miranda Evans,13-17,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0424,Lydia Green,5-12,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0425,Lawrence Flynn,36-60,Female,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0426,Zachary Mcdonald,18-35,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0427,Robert Solomon,18-35,Female,Meru,Meru Outreach,Distance,2026-05-24
-BEN0428,Jennifer Peters,60+,Male,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0429,Angela Parsons,36-60,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0430,Jennifer Rodriguez,13-17,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0431,Alice Davis,18-35,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0432,Debra King,13-17,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0433,Kyle Edwards,13-17,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0434,Jennifer Collins,18-35,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0435,Jamie Small,36-60,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0436,Christine Gonzalez,60+,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0437,Terry Jones,18-35,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0438,Tami Hopkins,60+,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0439,Edward Schmitt,13-17,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0440,Ruben Cunningham,18-35,Male,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0441,Elijah Burns,60+,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0442,Heather Fritz,5-12,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0443,Brian Jackson,60+,Male,Meru,Meru Outreach,Distance,2026-05-24
-BEN0444,William Campbell,36-60,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0445,Sally Peterson,13-17,Male,Meru,Meru Outreach,Children,2026-05-24
-BEN0446,Jonathan Wells,5-12,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0447,Adam Dennis,36-60,Female,Meru,Meru Outreach,Distance,2026-05-24
-BEN0448,Victoria Gallegos,18-35,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0449,Michael Williams,60+,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0450,Brett Rubio,60+,Female,Nakuru,Nakuru EyeCare,Children,2026-05-24
-BEN0451,Brandon Gibbs,18-35,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0452,Jay Ramirez,60+,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0453,Erika Buchanan,18-35,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0454,Sarah Lyons,13-17,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0455,Jessica Huffman,5-12,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0456,Ruth Burton,36-60,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-24
-BEN0457,Kenneth Reed,36-60,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0458,William Taylor,5-12,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0459,Zachary Weber,36-60,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0460,Erika Smith,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0461,Beverly Johnson,60+,Female,Meru,Meru Outreach,Distance,2026-05-24
-BEN0462,Jonathan Rivera,18-35,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0463,Bruce Ford,18-35,Male,Meru,Meru Outreach,Children,2026-05-24
-BEN0464,Oscar Moore,36-60,Female,Meru,Meru Outreach,Bifocal,2026-05-24
-BEN0465,Jonathan Simmons,5-12,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0466,Adam Jackson,13-17,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0467,Linda Mitchell,5-12,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0468,Rodney Gordon,36-60,Male,Meru,Meru Outreach,Distance,2026-05-24
-BEN0469,Richard Jordan,60+,Female,Meru,Meru Outreach,Distance,2026-05-24
-BEN0470,Dr. Matthew Hughes,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0471,Alexander Reed,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0472,Tracy Guzman,5-12,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-24
-BEN0473,Stephen Martin,5-12,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0474,Vincent Dalton,36-60,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0475,Seth Carson,18-35,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0476,Samantha Gonzalez,5-12,Male,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0477,Andrew Ryan,36-60,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
-BEN0478,Robert Snow,36-60,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-24
-BEN0479,Cynthia Bailey,5-12,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-24
-BEN0480,Steven Carey,18-35,Female,Meru,Meru Outreach,Children,2026-05-24
-BEN0481,Dean Johnson,60+,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-24
-BEN0482,Alan Frederick,5-12,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0483,Heather Guerrero,18-35,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0484,Darlene Johnson,18-35,Male,Meru,Meru Outreach,Distance,2026-05-24
-BEN0485,Gary Franklin,36-60,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0486,Zachary Dickerson,5-12,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-24
-BEN0487,Richard Allen,18-35,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0488,Kyle Scott,36-60,Male,Meru,Meru Outreach,Children,2026-05-24
-BEN0489,Alexander Woods,18-35,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0490,Carla Carter DVM,18-35,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0491,Sue Oneal,36-60,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-24
-BEN0492,Laura Armstrong,60+,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-24
-BEN0493,Andrew Lester,18-35,Male,Meru,Meru Outreach,Distance,2026-05-24
-BEN0494,Wesley Vasquez,36-60,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0495,John Green,36-60,Female,Meru,Meru Outreach,Distance,2026-05-24
-BEN0496,John Murphy,60+,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-24
-BEN0497,Julie Thompson,5-12,Male,Meru,Meru Outreach,Reading,2026-05-24
-BEN0498,Courtney Thompson,60+,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-24
-BEN0499,Anna Collins,60+,Female,Meru,Meru Outreach,Reading,2026-05-24
-BEN0500,Lisa Sheppard,60+,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-24
+BEN0001,Alison Alexander,5-12,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0002,Lance Johnson,13-17,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0003,James Mccann,5-12,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0004,Jennifer Rodriguez,13-17,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0005,Robert Miller,13-17,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0006,Jenna Herrera,13-17,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0007,Ronald Townsend,13-17,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0008,Christian Gonzalez,5-12,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0009,David Alvarado,18-35,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0010,Suzanne Bishop,60+,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0011,Donna Welch,60+,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0012,Ana Moore,5-12,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0013,Cindy Welch,5-12,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0014,Amy Barnes,18-35,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0015,Eric Sullivan,18-35,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0016,Timothy Phillips,5-12,Male,Meru,Meru Outreach,Distance,2026-05-25
+BEN0017,Christopher Burke,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0018,Scott Valentine,18-35,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0019,Christopher Taylor,18-35,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0020,Vanessa Henry,13-17,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0021,Joshua Walker,36-60,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0022,Jeremiah Bishop,13-17,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0023,Vanessa Banks,60+,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0024,Ronald Anderson,13-17,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0025,Joseph Goodwin,5-12,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0026,Christine Moore,60+,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0027,Robin Walton,60+,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0028,Nicole Smith,5-12,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0029,Dawn Garcia,18-35,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0030,Megan Bradford,5-12,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0031,Jon Macias,18-35,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0032,Brenda Smith,13-17,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0033,Elizabeth Boyd,5-12,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0034,Kelly Harvey,13-17,Male,Meru,Meru Outreach,Distance,2026-05-25
+BEN0035,Raymond Allen,5-12,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0036,Mark Ingram,13-17,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0037,Jane Floyd,60+,Female,Meru,Meru Outreach,Distance,2026-05-25
+BEN0038,Scott Smith,18-35,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0039,Katherine Kennedy,60+,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0040,Nicholas Johnson,13-17,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0041,Samuel Hatfield,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0042,Elizabeth Villa,5-12,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0043,Mark Campbell,5-12,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0044,Todd Fry,18-35,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0045,James Murphy,60+,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0046,Phillip Burgess,36-60,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0047,Eric Williams,36-60,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0048,Sandra Wiggins,36-60,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0049,Robert Robertson,36-60,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0050,Jennifer Quinn,13-17,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0051,Chad Drake,36-60,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0052,Nicole Bryan,13-17,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0053,Lisa Kelly,5-12,Male,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0054,Robert Whitney,13-17,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0055,Nicole Ortiz,13-17,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0056,Robert Martin,36-60,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0057,Morgan Bates,36-60,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0058,Tom Williams,13-17,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0059,Steven Lang,5-12,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0060,Kirsten Roberts,5-12,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0061,William Jensen,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0062,Dennis Horne,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0063,Alexander Campos,5-12,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0064,Alison Patel,36-60,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0065,William Romero,18-35,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0066,Desiree Shields,13-17,Female,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0067,Corey King Jr.,5-12,Male,Meru,Meru Outreach,Children,2026-05-25
+BEN0068,Daniel Fernandez,5-12,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0069,Jared Mcconnell,18-35,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0070,Johnny West,18-35,Male,Meru,Meru Outreach,Children,2026-05-25
+BEN0071,Joanna Dickerson,60+,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0072,Michelle Hunter,13-17,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0073,Frank Richardson,60+,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0074,Caitlin Clark,60+,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0075,Shelly Gomez,18-35,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0076,Joseph Davenport,5-12,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0077,Ashley Ellison,5-12,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0078,Robert Hammond,13-17,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0079,John Gomez,5-12,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0080,Amanda Erickson,18-35,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0081,Taylor Klein,5-12,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0082,Amanda Fletcher,18-35,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0083,Margaret Garcia,18-35,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0084,Larry Morris,13-17,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0085,Tina Thompson,13-17,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0086,Katherine Boyd,18-35,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0087,Eric Coleman,5-12,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0088,Heather Wallace,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0089,Lisa Clark,13-17,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0090,Hailey Brown,18-35,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0091,Ashley Rios,18-35,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0092,Jeffrey Hart,5-12,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0093,Amanda Butler,5-12,Male,Meru,Meru Outreach,Children,2026-05-25
+BEN0094,Linda Shelton,18-35,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0095,Michael Eaton,60+,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0096,Christopher Watts,36-60,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0097,Brianna Dixon,36-60,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0098,Traci Barrett,5-12,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0099,Tonya White,18-35,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0100,Brandon Turner,13-17,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0101,George Castaneda,60+,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0102,Catherine Solomon,18-35,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0103,Susan Miranda,60+,Female,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0104,Tonya Savage,36-60,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0105,Molly Goodwin,5-12,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0106,Vincent Richardson,13-17,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0107,Terry Jones,13-17,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0108,Zachary Sanchez,36-60,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0109,Mr. Andrew Lewis DDS,60+,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0110,Brendan Mendoza,36-60,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0111,Dr. Justin Allen,5-12,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0112,Kimberly Avila,60+,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0113,Mathew Long,5-12,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0114,Brian Fuentes,60+,Female,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0115,Paul Lopez,60+,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0116,Michael Lynn,36-60,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0117,Lisa Smith,60+,Female,Meru,Meru Outreach,Distance,2026-05-25
+BEN0118,Shannon Clements,36-60,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0119,Joseph Fitzpatrick,18-35,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0120,Joseph Webb,13-17,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0121,Chelsea Barton,13-17,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0122,Dustin Griffin,36-60,Female,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0123,Andrea Chung,5-12,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0124,Cody French,60+,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0125,Jordan Davis,5-12,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0126,Victoria White,36-60,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0127,Briana Allen,18-35,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0128,Ashley Patel,36-60,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0129,Willie Zimmerman,36-60,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0130,Mrs. Lisa Phillips,60+,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0131,Juan Hudson,13-17,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0132,Chad Young,18-35,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0133,Neil Booth,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0134,Kyle Charles,18-35,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0135,Sophia Anderson,36-60,Male,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0136,Tiffany Morrison,13-17,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0137,Penny Eaton,13-17,Male,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0138,Amanda Robinson,13-17,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0139,Melody White,60+,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0140,Charles Thomas,18-35,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0141,Dr. Robert Davis,18-35,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0142,James Massey,60+,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0143,Jose Howard,5-12,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0144,Erika Guerra DDS,60+,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0145,Sarah Madden,60+,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0146,Tammy Hancock,60+,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0147,Jennifer Hansen,36-60,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0148,Mark Smith,36-60,Male,Meru,Meru Outreach,Children,2026-05-25
+BEN0149,Evan Vincent,60+,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0150,Brooke Spencer,36-60,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0151,Troy Ortiz,5-12,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0152,Carla Bates,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0153,Molly Jackson,36-60,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0154,Christopher Bates,13-17,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0155,Jacqueline Reyes,18-35,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0156,Joanna Snow,5-12,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0157,Ashley Hoffman,60+,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0158,Tyler Jenkins,36-60,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0159,Thomas Warner,13-17,Female,Meru,Meru Outreach,Distance,2026-05-25
+BEN0160,Charles Curtis,60+,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0161,Kenneth Davies,36-60,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0162,Joshua Lopez,18-35,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0163,Todd Moore,5-12,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0164,Michael Orozco,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0165,Michael Vazquez,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0166,Candace Smith,13-17,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0167,Linda Anderson,13-17,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0168,Rebecca Lewis,18-35,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0169,Joseph Gordon,13-17,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0170,Jennifer Lee,60+,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0171,Patricia Miles,36-60,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0172,Tracy Jones,18-35,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0173,Christopher Rivera,36-60,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0174,Elizabeth Jackson,13-17,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0175,Amanda Carlson,13-17,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0176,Kimberly Rivera,60+,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0177,Matthew Allen,18-35,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0178,William Anderson,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0179,Gary Thornton,18-35,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0180,Andre Hawkins,13-17,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0181,Austin Cantrell,36-60,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0182,Michael Moreno,5-12,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0183,Tara Salazar,36-60,Male,Meru,Meru Outreach,Distance,2026-05-25
+BEN0184,Emma Cooke,60+,Male,Meru,Meru Outreach,Children,2026-05-25
+BEN0185,Michael Heath,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0186,Alyssa Moore,13-17,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0187,David Campbell,18-35,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0188,Eric Brown,36-60,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0189,Matthew Hoover,60+,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0190,Jason Perez,60+,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0191,Joseph Bowman,60+,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0192,Justin Benitez,13-17,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0193,Felicia Perkins,13-17,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0194,Tamara Barnett,13-17,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0195,Dylan Wood,36-60,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0196,Robert Edwards,18-35,Male,Meru,Meru Outreach,Distance,2026-05-25
+BEN0197,William Arnold,36-60,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0198,Jason Jacobs,60+,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0199,Erik Miller,18-35,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0200,Felicia Dixon,36-60,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0201,Barbara Soto,5-12,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0202,Sharon Castro,36-60,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0203,Madeline Higgins,60+,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0204,Elizabeth Foster,36-60,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0205,Kevin Perez,13-17,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0206,Nicole Lang,5-12,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0207,Kenneth Ellis,5-12,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0208,Kayla Long,60+,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0209,James Garcia,36-60,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0210,Nancy Crosby,36-60,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0211,Tony Roberts,18-35,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0212,Jenna Jenkins,5-12,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0213,Dr. Ebony Hicks,13-17,Female,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0214,Monica Williams,18-35,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0215,Robert Miller,13-17,Male,Meru,Meru Outreach,Children,2026-05-25
+BEN0216,Dakota Escobar,36-60,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0217,Adriana Farrell,36-60,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0218,Nancy Soto,5-12,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0219,Jean Marks,36-60,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0220,Jacob Page,13-17,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0221,David Garner,36-60,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0222,Lance Lee,5-12,Female,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0223,Harold Adams,36-60,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0224,Perry Jenkins,18-35,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0225,Kristina Perez MD,5-12,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0226,Juan Miller,18-35,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0227,Renee Smith,5-12,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0228,Kenneth Walker,36-60,Male,Meru,Meru Outreach,Distance,2026-05-25
+BEN0229,Justin Bowers,60+,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0230,Aaron Rose,5-12,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0231,Elizabeth Rivera,60+,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0232,Anthony Leach,18-35,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0233,Jacob Thomas,36-60,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0234,Lisa Mueller,36-60,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0235,Sandra Lopez,18-35,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0236,Gina Andrews,36-60,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0237,Brendan Escobar,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0238,David Sullivan,5-12,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0239,Brittney Baker,60+,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0240,Christopher Barrera,13-17,Female,Meru,Meru Outreach,Distance,2026-05-25
+BEN0241,Eddie Alvarado,60+,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0242,Christine Oneal,5-12,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0243,Alexis Newton,60+,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0244,Ms. Charlene Mitchell MD,18-35,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0245,Vanessa Phillips,13-17,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0246,Erika Newton,13-17,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0247,Bridget Stanley,18-35,Male,Meru,Meru Outreach,Children,2026-05-25
+BEN0248,Nancy Hayden,13-17,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0249,Frances Pennington,5-12,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0250,Tina Allen,60+,Male,Meru,Meru Outreach,Children,2026-05-25
+BEN0251,Adam Brennan,18-35,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0252,Erin Strong,13-17,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0253,Mrs. Carolyn Tyler,60+,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0254,Jessica Coleman,18-35,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0255,Jerome Thompson,5-12,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0256,Shannon Robertson,5-12,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0257,Keith Cain,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0258,Todd Adams,60+,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0259,William Luna,36-60,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0260,Hector Arnold,18-35,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0261,Austin Guzman,13-17,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0262,Regina Kelley,60+,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0263,Harold Garcia,18-35,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0264,Brian Francis,5-12,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0265,Gail Smith,18-35,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0266,Sergio Rodriguez,5-12,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0267,Dylan Rodriguez,18-35,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0268,Mark Kline,13-17,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0269,Laura Spencer,5-12,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0270,Kelly Mcintyre,18-35,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0271,Alice Green,13-17,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0272,Stephanie Lee,36-60,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0273,Melissa Curtis,36-60,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0274,Roberto Brown,60+,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0275,Amy Alvarez,36-60,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0276,Gabriela Curry,36-60,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0277,Dr. Randall Robinson,36-60,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0278,Alex Bailey,60+,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0279,Adam Harrison,18-35,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0280,Nicholas Morris,36-60,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0281,Jason Wilson,60+,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0282,Daniel Berger,13-17,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0283,Amber Palmer,36-60,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0284,Nicole Small,36-60,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0285,Angela Knight,13-17,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0286,Steven Wallace,5-12,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0287,Mary Ramos,18-35,Male,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0288,Melissa Reed,5-12,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0289,Debra Ramirez,5-12,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0290,David Page,5-12,Male,Meru,Meru Outreach,Distance,2026-05-25
+BEN0291,Michelle Andrews,13-17,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0292,Derek Hutchinson,5-12,Female,Meru,Meru Outreach,Distance,2026-05-25
+BEN0293,Sarah Alvarado,60+,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0294,Rachel Ramirez,13-17,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0295,Paul Martinez,18-35,Male,Meru,Meru Outreach,Distance,2026-05-25
+BEN0296,Jill Anderson,60+,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0297,Leonard Hoffman,5-12,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0298,Carolyn Steele,36-60,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0299,Michael Townsend,18-35,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0300,Sara Swanson,5-12,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0301,Brandon Hogan,5-12,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0302,Susan Jones,36-60,Female,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0303,Eric Watson,13-17,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0304,Albert Walsh,5-12,Female,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0305,Elizabeth Reed,5-12,Male,Meru,Meru Outreach,Children,2026-05-25
+BEN0306,Michael Smith,5-12,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0307,Melissa King,13-17,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0308,James Patrick,5-12,Male,Meru,Meru Outreach,Children,2026-05-25
+BEN0309,Bradley Cervantes,13-17,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0310,Jacqueline Lewis,60+,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0311,Katie Murray,5-12,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0312,Ian Carter,5-12,Female,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0313,Rebecca Edwards,36-60,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0314,Thomas White,5-12,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0315,James Herrera,18-35,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0316,Dana Foley,13-17,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0317,William Williams,36-60,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0318,John Hayes,18-35,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0319,Heather Galvan,60+,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0320,Steve Camacho,13-17,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0321,Robin Griffin,18-35,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0322,Carolyn Mayer,5-12,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0323,Christopher Russell,60+,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0324,Ryan Anthony,13-17,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0325,Mary Hendrix,36-60,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0326,Kenneth Mayo,18-35,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0327,Claudia Perez,36-60,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0328,Brittany Morrison,18-35,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0329,Debra Kirk,36-60,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0330,Phillip Alvarez,18-35,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0331,Elizabeth Kelly,36-60,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0332,Nicole Gibson,60+,Male,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0333,Elizabeth Simpson,36-60,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0334,Mr. Justin Frazier,18-35,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0335,Lauren Gutierrez,18-35,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0336,Vanessa Barnes,18-35,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0337,Danielle Ellis,18-35,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0338,Crystal Vaughan,60+,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0339,Valerie Edwards,36-60,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0340,Kevin Hill,60+,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0341,Elizabeth Hughes,60+,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0342,Kendra Garrett,5-12,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0343,Kathryn Francis,13-17,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0344,Catherine Thomas,13-17,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0345,Robert Howard,18-35,Male,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0346,Sharon Pearson,60+,Male,Meru,Meru Outreach,Children,2026-05-25
+BEN0347,Elizabeth Walker,13-17,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0348,Michael Brown,5-12,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0349,Jessica Gibson DVM,36-60,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0350,Keith Mccall,60+,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0351,Jennifer Davis,13-17,Female,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0352,Brooke Miller,18-35,Female,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0353,Charles Washington,13-17,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0354,Jorge Coleman,36-60,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0355,Erik Roach,18-35,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0356,Mark Thomas,36-60,Male,Meru,Meru Outreach,Children,2026-05-25
+BEN0357,Jeremy Haley,13-17,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0358,Barbara Martin,36-60,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0359,Alexander Barr,13-17,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0360,Shannon Robertson,13-17,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0361,Douglas Gonzalez,18-35,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0362,Jennifer Johnson,18-35,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0363,Mrs. Amber Morris,36-60,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0364,Destiny Carney,18-35,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0365,Charles Peterson,5-12,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0366,Christopher Watkins,5-12,Male,Meru,Meru Outreach,Distance,2026-05-25
+BEN0367,Gabrielle Anderson,60+,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0368,James Holden,36-60,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0369,Maria Hogan,18-35,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0370,Christina Hardy,13-17,Female,Meru,Meru Outreach,Distance,2026-05-25
+BEN0371,Joy Grant,60+,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0372,Steve Huff,36-60,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0373,Gregory Palmer,18-35,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0374,Stephen Peters,5-12,Female,Meru,Meru Outreach,Distance,2026-05-25
+BEN0375,Kelly Short,60+,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0376,Lisa Lee,18-35,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0377,Michael Clark,36-60,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0378,Joshua Fritz,36-60,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0379,Sandra Powell,5-12,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0380,Daniel Webster,18-35,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0381,Jeremy Middleton,5-12,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0382,Mallory Robinson,5-12,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0383,Melissa Mitchell,18-35,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0384,Tamara Burke,36-60,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0385,Shannon Garcia,36-60,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0386,Jasmine Roberts,36-60,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0387,Emily Guzman,60+,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0388,Deanna Giles,5-12,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0389,Carlos Martinez,36-60,Female,Meru,Meru Outreach,Distance,2026-05-25
+BEN0390,Jonathan Cardenas DDS,18-35,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0391,Ronald Brown,60+,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0392,James Walker,5-12,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0393,Laura Meyers,5-12,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0394,Tyler Walker,13-17,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0395,Kelli Lewis,18-35,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0396,Keith Moss,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0397,Cory Murphy,5-12,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0398,Steven Peters,18-35,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0399,Valerie King,5-12,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0400,Edwin Lopez,60+,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0401,Ryan Pearson,36-60,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0402,William Brock,13-17,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0403,Lisa Moore,36-60,Male,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0404,Philip Perry,18-35,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0405,Cindy Powell,18-35,Male,Meru,Meru Outreach,Distance,2026-05-25
+BEN0406,Andrea Chang,60+,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0407,Kevin Young,13-17,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0408,Jesus Davis,18-35,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0409,Joseph Townsend,60+,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0410,Crystal Adams,36-60,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0411,John Williams,60+,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0412,Brandy Kane,5-12,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0413,Annette Martinez,13-17,Male,Meru,Meru Outreach,Distance,2026-05-25
+BEN0414,Savannah Warren,60+,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0415,Steven Bender,18-35,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0416,Russell Allison,13-17,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0417,Richard Phillips,18-35,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0418,Michael Cuevas,18-35,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0419,Angela Wright,13-17,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0420,David Davis,5-12,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0421,Ronald Strickland,60+,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0422,Andrea Thomas,60+,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0423,Melissa Carr,13-17,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0424,Eugene Everett,5-12,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0425,Jeremy Smith,36-60,Female,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0426,Jason Terry,18-35,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0427,Abigail Arroyo,18-35,Female,Meru,Meru Outreach,Distance,2026-05-25
+BEN0428,Bianca Grant,60+,Male,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0429,Todd Barnett,36-60,Male,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0430,Rhonda Flores,13-17,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0431,Andrew Weber,18-35,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0432,Mrs. Jessica Camacho,13-17,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0433,Desiree Walker DDS,13-17,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0434,Lori Rhodes,18-35,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0435,Theresa Wilkins,36-60,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0436,Stephanie Wilson,60+,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0437,Tina Tanner,18-35,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0438,Heather Davis,60+,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0439,Bonnie Green,13-17,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0440,Brandon Washington,18-35,Male,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0441,Christopher Gomez,60+,Male,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0442,Jenny Russell,5-12,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0443,Christopher Taylor,60+,Male,Meru,Meru Outreach,Distance,2026-05-25
+BEN0444,Troy Luna,36-60,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0445,Ashley Garcia,13-17,Male,Meru,Meru Outreach,Children,2026-05-25
+BEN0446,Sarah Morgan,5-12,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0447,Mrs. Jessica Bradford,36-60,Female,Meru,Meru Outreach,Distance,2026-05-25
+BEN0448,Holly Rice,18-35,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0449,Kimberly Wright,60+,Female,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0450,Joseph Cantrell,60+,Female,Nakuru,Nakuru EyeCare,Children,2026-05-25
+BEN0451,Sheryl Pena,18-35,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0452,Heather Nguyen,60+,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0453,Priscilla Hernandez,18-35,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0454,Carrie Holland,13-17,Female,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0455,Edward Saunders,5-12,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0456,William Ramirez,36-60,Female,Nairobi,Nairobi Vision Drive,Children,2026-05-25
+BEN0457,Ellen Murray,36-60,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0458,Carlos Stewart,5-12,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0459,Molly Gonzalez,36-60,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0460,Robin Taylor,36-60,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0461,Cynthia Wright,60+,Female,Meru,Meru Outreach,Distance,2026-05-25
+BEN0462,Laura Williams,18-35,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0463,Michelle Friedman,18-35,Male,Meru,Meru Outreach,Children,2026-05-25
+BEN0464,Jeffrey Rogers,36-60,Female,Meru,Meru Outreach,Bifocal,2026-05-25
+BEN0465,David Garcia,5-12,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0466,Robert Goodwin,13-17,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0467,Aaron Lambert,5-12,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0468,Mallory Washington,36-60,Male,Meru,Meru Outreach,Distance,2026-05-25
+BEN0469,Sandra Blackwell,60+,Female,Meru,Meru Outreach,Distance,2026-05-25
+BEN0470,Christopher Park,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0471,Darrell Morrison,60+,Male,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0472,Richard Cannon,5-12,Female,Nairobi,Nairobi Vision Drive,Bifocal,2026-05-25
+BEN0473,Mary Koch,5-12,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0474,Sarah Owen,36-60,Female,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0475,Michael Stein,18-35,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0476,Craig Silva,5-12,Male,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0477,Tanya Mcdaniel,36-60,Male,Kisumu,Kisumu Sight Camp,Reading,2026-05-25
+BEN0478,David Black,36-60,Male,Nakuru,Nakuru EyeCare,Bifocal,2026-05-25
+BEN0479,Ashley Porter,5-12,Female,Nairobi,Nairobi Vision Drive,Reading,2026-05-25
+BEN0480,Jocelyn Woods,18-35,Female,Meru,Meru Outreach,Children,2026-05-25
+BEN0481,Brandon Walters,60+,Female,Kisumu,Kisumu Sight Camp,Bifocal,2026-05-25
+BEN0482,Rachael Moore,5-12,Female,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0483,Larry Thomas,18-35,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0484,Sergio Hooper,18-35,Male,Meru,Meru Outreach,Distance,2026-05-25
+BEN0485,Susan Campbell,36-60,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0486,Donna Smith,5-12,Male,Nakuru,Nakuru EyeCare,Distance,2026-05-25
+BEN0487,Briana Sullivan,18-35,Male,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0488,Lisa Salinas,36-60,Male,Meru,Meru Outreach,Children,2026-05-25
+BEN0489,Henry Hill,18-35,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0490,Christine Johnson,18-35,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0491,Terri Marshall,36-60,Female,Nairobi,Nairobi Vision Drive,Distance,2026-05-25
+BEN0492,Brian Brock,60+,Female,Nakuru,Nakuru EyeCare,Reading,2026-05-25
+BEN0493,Felicia Logan,18-35,Male,Meru,Meru Outreach,Distance,2026-05-25
+BEN0494,Patricia Diaz,36-60,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0495,Ronald Smith,36-60,Female,Meru,Meru Outreach,Distance,2026-05-25
+BEN0496,Vanessa Thompson,60+,Male,Kisumu,Kisumu Sight Camp,Children,2026-05-25
+BEN0497,Jacqueline Gould,5-12,Male,Meru,Meru Outreach,Reading,2026-05-25
+BEN0498,Charlotte Zuniga,60+,Male,Kisumu,Kisumu Sight Camp,Distance,2026-05-25
+BEN0499,Joseph Morgan,60+,Female,Meru,Meru Outreach,Reading,2026-05-25
+BEN0500,Gary Morgan,60+,Female,Kisumu,Kisumu Sight Camp,Reading,2026-05-25

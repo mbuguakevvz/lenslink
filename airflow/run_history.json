@@ -1,0 +1,66 @@
+[
+  {
+    "run_id": "20260525_223840",
+    "started": "2026-05-25T22:38:40.478777",
+    "finished": "2026-05-25T22:38:49.439965",
+    "duration": 8.96,
+    "status": "FAILED",
+    "tasks": {
+      "generate_synthetic_data": {
+        "status": "success",
+        "elapsed": 3.04,
+        "attempts": 1
+      },
+      "ingest_to_duckdb": {
+        "status": "success",
+        "elapsed": 1.86,
+        "attempts": 1
+      },
+      "run_transformations": {
+        "status": "failed",
+        "elapsed": 4.05,
+        "attempts": 2,
+        "error": "Traceback (most recent call last):\n  File \"c:\\Users\\user\\lenslink\\transforms\\transform.py\", line 5, in <module>\n    print(\"\\U0001f986 Connected to DuckDB\\n\")\n  File \"C:\\Users\\user\\AppData\\Local\\Programs\\Python\\Python310\\lib\\encodings\\cp1252.py\", line 19, in encode\n    return codecs.charmap_encode(input,self.errors,encoding_table)[0]\nUnicodeEncodeError: 'charmap' codec can't encode character '\\U0001f986' in position 0: character maps to <undefined>"
+      }
+    }
+  },
+  {
+    "run_id": "20260526_081121",
+    "started": "2026-05-26T08:11:21.407315",
+    "finished": "2026-05-26T08:11:33.545943",
+    "duration": 12.14,
+    "status": "SUCCESS",
+    "tasks": {
+      "generate_synthetic_data": {
+        "status": "success",
+        "elapsed": 2.5,
+        "attempts": 1
+      },
+      "ingest_to_duckdb": {
+        "status": "success",
+        "elapsed": 1.73,
+        "attempts": 1
+      },
+      "run_transformations": {
+        "status": "success",
+        "elapsed": 1.75,
+        "attempts": 1
+      },
+      "cohort_analysis": {
+        "status": "success",
+        "elapsed": 1.88,
+        "attempts": 1
+      },
+      "sentiment_pipeline": {
+        "status": "success",
+        "elapsed": 2.84,
+        "attempts": 1
+      },
+      "healthcheck": {
+        "status": "success",
+        "elapsed": 1.41,
+        "attempts": 1
+      }
+    }
+  }
+]
